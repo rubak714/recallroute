@@ -1,0 +1,2162 @@
+[
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Where do the light reactions take place?",
+  "verdict": "right",
+  "answer": "thylakoid membrane",
+  "quote": "The light reactions take place in the thylakoid membrane.",
+  "accepted": true,
+  "ms": 1440,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1440,
+    "in_tokens": 288,
+    "out_tokens": 35,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Which enzyme fixes CO2?",
+  "verdict": "right",
+  "answer": "RuBisCO",
+  "quote": "The Calvin cycle takes place in the stroma. It uses the ATP and NADPH from the light reactions to turn CO2 into sugar.",
+  "accepted": false,
+  "ms": 2504,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2504,
+    "in_tokens": 286,
+    "out_tokens": 57,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "What gas is released as a by-product?",
+  "verdict": "right",
+  "answer": "oxygen",
+  "quote": "Chlorophyll absorbs light, water is split, and oxygen is released as a by-product.",
+  "accepted": true,
+  "ms": 1986,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1986,
+    "in_tokens": 289,
+    "out_tokens": 43,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Why does the Calvin cycle stop soon after dark?",
+  "verdict": "right",
+  "answer": "The Calvin cycle stops soon after dark because ATP and NADPH run out.",
+  "quote": "The Calvin cycle does not need light directly, but it stops soon after dark because ATP and NADPH run out.",
+  "accepted": true,
+  "ms": 3363,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3363,
+    "in_tokens": 290,
+    "out_tokens": 56,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "How can a hot, dry day slow down photosynthesis?",
+  "verdict": "wrong",
+  "answer": "On hot, dry days plants close their stomata to save water.",
+  "quote": "On hot, dry days plants close their stomata to save water.",
+  "accepted": true,
+  "ms": 1840,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1839,
+    "in_tokens": 292,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "What is the difference between where the light reactions and the Calvin cycle happen?",
+  "verdict": "right",
+  "answer": "The light reactions happen in the thylakoid membrane of chloroplasts, while the Calvin cycle happens in the stroma.",
+  "quote": "The light reactions make ATP and NADPH.",
+  "accepted": false,
+  "ms": 2947,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2947,
+    "in_tokens": 295,
+    "out_tokens": 53,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Who discovered photosynthesis?",
+  "verdict": "wrong",
+  "answer": "Charles Darwin",
+  "quote": "Photosynthesis turns light energy into chemical energy. It happens in the chloroplasts of plant cells.",
+  "accepted": false,
+  "ms": 1501,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1501,
+    "in_tokens": 285,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Why are some leaves red in autumn?",
+  "verdict": "wrong",
+  "answer": "Because some leaves close their stomata to save water on hot, dry days.",
+  "quote": "On hot, dry days plants close their stomata to save water.",
+  "accepted": true,
+  "ms": 2008,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2008,
+    "in_tokens": 288,
+    "out_tokens": 50,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "When did the Roman Republic begin?",
+  "verdict": "right",
+  "answer": "509 BC",
+  "quote": "The Roman Republic began in 509 BC, when the last king, Tarquin the Proud, was driven out.",
+  "accepted": true,
+  "ms": 2689,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2689,
+    "in_tokens": 304,
+    "out_tokens": 42,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How long could a dictator serve in a crisis?",
+  "verdict": "right",
+  "answer": "six months",
+  "quote": "In a crisis the Senate could name a dictator, but only for six months.",
+  "accepted": true,
+  "ms": 1696,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1696,
+    "in_tokens": 307,
+    "out_tokens": 39,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Who won the battle of Actium?",
+  "verdict": "right",
+  "answer": "Octavian",
+  "quote": "Octavian defeated Mark Antony at Actium in 31 BC and became the first emperor, Augustus, in 27 BC",
+  "accepted": true,
+  "ms": 1836,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1836,
+    "in_tokens": 305,
+    "out_tokens": 45,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Why were there two consuls instead of one?",
+  "verdict": "right",
+  "answer": "The two consuls were elected every year to ensure that no single man could rule like a king.",
+  "quote": "Two consuls were elected every year.",
+  "accepted": false,
+  "ms": 1889,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1888,
+    "in_tokens": 307,
+    "out_tokens": 45,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Why was Caesar murdered?",
+  "verdict": "right",
+  "answer": "Caesar was murdered because senators feared he would become king.",
+  "quote": "He was named dictator for life and was murdered in 44 BC by senators who feared he would become king.",
+  "accepted": true,
+  "ms": 2187,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2187,
+    "in_tokens": 302,
+    "out_tokens": 51,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How did the plebeians get their own officials?",
+  "verdict": "right",
+  "answer": "After they went on strike in 494 BC, they won their own officials, the tribunes of the plebs, who could block laws.",
+  "quote": "After they went on strike in 494 BC, they won their own officials, the tribunes of the plebs, who could block laws.",
+  "accepted": true,
+  "ms": 3679,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3679,
+    "in_tokens": 308,
+    "out_tokens": 78,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How many soldiers crossed the Rubicon?",
+  "verdict": "wrong",
+  "answer": "Julius Caesar",
+  "quote": "Julius Caesar crossed the Rubicon with his army in 49 BC, which started a civil war.",
+  "accepted": true,
+  "ms": 1730,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1730,
+    "in_tokens": 305,
+    "out_tokens": 42,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Which language did the plebeians speak?",
+  "verdict": "wrong",
+  "answer": "The plebeians spoke Latin.",
+  "quote": "The plebeians were ordinary citizens.",
+  "accepted": false,
+  "ms": 1449,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1449,
+    "in_tokens": 306,
+    "out_tokens": 32,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What is a legal maximum price called?",
+  "verdict": "right",
+  "answer": "price ceiling",
+  "quote": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell.",
+  "accepted": true,
+  "ms": 3725,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3725,
+    "in_tokens": 314,
+    "out_tokens": 61,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What does elasticity measure?",
+  "verdict": "wrong",
+  "answer": "Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+  "quote": "Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+  "accepted": true,
+  "ms": 2445,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2445,
+    "in_tokens": 311,
+    "out_tokens": 55,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Give the example of a price floor from the notes.",
+  "verdict": "wrong",
+  "answer": "A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus.",
+  "quote": "A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus.",
+  "accepted": true,
+  "ms": 2928,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2928,
+    "in_tokens": 317,
+    "out_tokens": 65,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Why can rent control cause a shortage?",
+  "verdict": "wrong",
+  "answer": "Because rent control sets a legal minimum price, and if it is set below the equilibrium price, it causes a surplus.",
+  "quote": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell.",
+  "accepted": true,
+  "ms": 3342,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3342,
+    "in_tokens": 314,
+    "out_tokens": 78,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Why is demand for insulin inelastic but demand for one brand of cola elastic?",
+  "verdict": "wrong",
+  "answer": "Demand for insulin is inelastic because patients need it at any price.",
+  "quote": "Demand for insulin is inelastic, because patients need it at any price.",
+  "accepted": true,
+  "ms": 2298,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2298,
+    "in_tokens": 322,
+    "out_tokens": 49,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Compare what a price ceiling and a price floor can cause.",
+  "verdict": "wrong",
+  "answer": "A price ceiling can cause a surplus, while a price floor can cause a shortage.",
+  "quote": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell.",
+  "accepted": false,
+  "ms": 3291,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3291,
+    "in_tokens": 318,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Who wrote The Wealth of Nations?",
+  "verdict": "wrong",
+  "answer": "Adam Smith",
+  "quote": "The Wealth of Nations",
+  "accepted": false,
+  "ms": 1575,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1575,
+    "in_tokens": 313,
+    "out_tokens": 32,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What is the minimum wage in Germany?",
+  "verdict": "wrong",
+  "answer": "The minimum wage in Germany is €9.27 per hour.",
+  "quote": "A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus.",
+  "accepted": false,
+  "ms": 2524,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2524,
+    "in_tokens": 314,
+    "out_tokens": 59,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the unit of force?",
+  "verdict": "right",
+  "answer": "newton",
+  "quote": "The unit of force is the newton.",
+  "accepted": true,
+  "ms": 2342,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2342,
+    "in_tokens": 313,
+    "out_tokens": 32,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the first law also called?",
+  "verdict": "wrong",
+  "answer": "Newton's First Law",
+  "quote": "an object stays at rest or keeps moving in a straight line at constant speed unless a net force acts on it.",
+  "accepted": false,
+  "ms": 2248,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2248,
+    "in_tokens": 314,
+    "out_tokens": 52,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is mass measured in?",
+  "verdict": "right",
+  "answer": "kilograms",
+  "quote": "Mass is the amount of matter and is measured in kilograms.",
+  "accepted": true,
+  "ms": 1858,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1858,
+    "in_tokens": 312,
+    "out_tokens": 39,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "Why do the two forces of the third law not cancel each other?",
+  "verdict": "right",
+  "answer": "because they act on different objects",
+  "quote": "The two forces act on different objects, so they do not cancel each other.",
+  "accepted": true,
+  "ms": 1961,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1961,
+    "in_tokens": 320,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "How can a rocket move in empty space?",
+  "verdict": "right",
+  "answer": "A rocket moves because it pushes gas backwards, and the gas pushes the rocket forwards.",
+  "quote": "A rocket moves because it pushes gas backwards, and the gas pushes the rocket forwards.",
+  "accepted": true,
+  "ms": 2602,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2602,
+    "in_tokens": 315,
+    "out_tokens": 54,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "Explain what happens to your mass and your weight on the Moon.",
+  "verdict": "right",
+  "answer": "On the Moon, your mass stays the same, but your weight is about one sixth.",
+  "quote": "On the Moon, your mass stays the same, but your weight is about one sixth.",
+  "accepted": true,
+  "ms": 2481,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2481,
+    "in_tokens": 319,
+    "out_tokens": 53,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What year did Newton publish his laws?",
+  "verdict": "wrong",
+  "answer": "1687",
+  "quote": "Newton published his laws in 1687",
+  "accepted": false,
+  "ms": 1641,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1641,
+    "in_tokens": 314,
+    "out_tokens": 32,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the weight of the Moon?",
+  "verdict": "wrong",
+  "answer": "the weight of the Moon is about one sixth of the Earth's weight.",
+  "quote": "Weight is the pull of gravity on that mass and is measured in newtons.",
+  "accepted": false,
+  "ms": 2455,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2455,
+    "in_tokens": 314,
+    "out_tokens": 51,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wann wurde die Bastille gestürmt?",
+  "verdict": "right",
+  "answer": "14. Juli 1789",
+  "quote": "Am 14. Juli 1789 stürmte eine Menge die Bastille, ein Gefängnis und Symbol der königlichen Macht.",
+  "accepted": true,
+  "ms": 4349,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4349,
+    "in_tokens": 352,
+    "out_tokens": 63,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wie viel Prozent der Bevölkerung gehörten zum Dritten Stand?",
+  "verdict": "right",
+  "answer": "98",
+  "quote": "98 Prozent der Bevölkerung ausmachte.",
+  "accepted": true,
+  "ms": 2002,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2002,
+    "in_tokens": 359,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wer führte die Schreckensherrschaft an?",
+  "verdict": "right",
+  "answer": "Robespierre",
+  "quote": "Am 14. Juli 1789 stürmte eine Menge die Bastille, ein Gefängnis und Symbol der königlichen Macht.",
+  "accepted": false,
+  "ms": 2820,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2820,
+    "in_tokens": 355,
+    "out_tokens": 59,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Warum war Frankreich fast bankrott?",
+  "verdict": "right",
+  "answer": "Die Französische Revolution begann 1789. Frankreich war fast bankrott, vor allem durch teure Kriege und den Hof in Versailles.",
+  "quote": "Frankreich war fast bankrott, vor allem durch teure Kriege und den Hof in Versailles.",
+  "accepted": true,
+  "ms": 4005,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4005,
+    "in_tokens": 351,
+    "out_tokens": 85,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Warum hungerten viele Menschen in Paris?",
+  "verdict": "wrong",
+  "answer": "Die Menschen in Paris hungerten, weil die Ernteerträge stark gestiegen waren und der Preis des Brotes stark gestiegen war.",
+  "quote": "Nach schlechten Ernten stieg der Brotpreis stark, und viele Menschen in Paris hungerten.",
+  "accepted": false,
+  "ms": 4766,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4766,
+    "in_tokens": 351,
+    "out_tokens": 76,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Erkläre, warum der Dritte Stand unzufrieden war.",
+  "verdict": "wrong",
+  "answer": "Der Dritte Stand war unzufrieden, weil er nur 98 Prozent der Bevölkerung ausmachte.",
+  "quote": "Nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.",
+  "accepted": true,
+  "ms": 3907,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3906,
+    "in_tokens": 359,
+    "out_tokens": 82,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wie viele Gefangene waren in der Bastille?",
+  "verdict": "wrong",
+  "answer": "nur 4 Gefangene",
+  "quote": "nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.",
+  "accepted": false,
+  "ms": 2946,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2946,
+    "in_tokens": 353,
+    "out_tokens": 63,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wann wurde Napoleon Kaiser?",
+  "verdict": "wrong",
+  "answer": "1799",
+  "quote": "Im August 1789 beschloss die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte.",
+  "accepted": false,
+  "ms": 2370,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2370,
+    "in_tokens": 348,
+    "out_tokens": 53,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Which port does HTTPS use?",
+  "verdict": "right",
+  "answer": "HTTPS uses port 443",
+  "quote": "The browser then sends an HTTP request. A status code answers: 200 means OK, 404 means not found, and 500 means the server had an error.",
+  "accepted": false,
+  "ms": 2970,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2970,
+    "in_tokens": 327,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "What does status code 404 mean?",
+  "verdict": "right",
+  "answer": "404 means not found",
+  "quote": "For HTTPS, a TLS handshake follows. The server shows a certificate, so the browser can check that it talks to the right server, and both agree on a key for encryption.",
+  "accepted": false,
+  "ms": 3227,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3226,
+    "in_tokens": 329,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "What does a DNS server return?",
+  "verdict": "right",
+  "answer": "The browser first asks a DNS server for the IP address that belongs to the name.",
+  "quote": "When you type a web address, the browser first asks a DNS server for the IP address that belongs to the name.",
+  "accepted": true,
+  "ms": 2448,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2448,
+    "in_tokens": 328,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Why is UDP used for video calls?",
+  "verdict": "wrong",
+  "answer": "UDP is used for video calls because it is faster and can start immediately, whereas TCP requires a three-way handshake and can lose packets.",
+  "quote": "UDP is faster to start, and it is used for video calls, where a late packet is useless anyway.",
+  "accepted": false,
+  "ms": 2392,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2392,
+    "in_tokens": 329,
+    "out_tokens": 70,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "How does TCP make sure that data arrives complete?",
+  "verdict": "wrong",
+  "answer": "TCP makes sure that data arrives complete by sending data in packets, called bytes, and then reassembling them in the correct order.",
+  "quote": "When you type a web address, the browser first asks a DNS server for the IP address that belongs to the name.",
+  "accepted": false,
+  "ms": 2627,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2627,
+    "in_tokens": 331,
+    "out_tokens": 70,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Why is the second visit to a page faster?",
+  "verdict": "right",
+  "answer": "The second visit to a page is faster because images and scripts are often kept in a cache, so the browser can retrieve them quickly without having to request the page again.",
+  "quote": "images and scripts are often kept in a cache, so the second visit is faster.",
+  "accepted": false,
+  "ms": 2503,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2503,
+    "in_tokens": 331,
+    "out_tokens": 72,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Which port does FTP use?",
+  "verdict": "wrong",
+  "answer": "FTP uses port 21",
+  "quote": "The browser then sends an HTTP request.",
+  "accepted": false,
+  "ms": 1262,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1262,
+    "in_tokens": 327,
+    "out_tokens": 35,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Who invented the web browser?",
+  "verdict": "wrong",
+  "answer": "Netscape",
+  "quote": "When you type a web address, the browser first asks a DNS server for the IP address that belongs to the name.",
+  "accepted": false,
+  "ms": 1735,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1735,
+    "in_tokens": 327,
+    "out_tokens": 50,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Where do the light reactions take place?",
+  "verdict": "right",
+  "answer": "thylakoid membrane",
+  "quote": "The light reactions take place in the thylakoid membrane.",
+  "accepted": true,
+  "ms": 1603,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1603,
+    "in_tokens": 288,
+    "out_tokens": 35,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Which enzyme fixes CO2?",
+  "verdict": "right",
+  "answer": "The enzyme that fixes CO2 is called RuBisCO.",
+  "quote": "The enzyme that fixes CO2 is called RuBisCO.",
+  "accepted": true,
+  "ms": 7498,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2020,
+    "in_tokens": 286,
+    "out_tokens": 57,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 5477,
+    "in_tokens": 264,
+    "out_tokens": 42,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "What gas is released as a by-product?",
+  "verdict": "right",
+  "answer": "oxygen",
+  "quote": "Chlorophyll absorbs light, water is split, and oxygen is released as a by-product.",
+  "accepted": true,
+  "ms": 1773,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1773,
+    "in_tokens": 289,
+    "out_tokens": 43,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Why does the Calvin cycle stop soon after dark?",
+  "verdict": "right",
+  "answer": "The Calvin cycle stops soon after dark because ATP and NADPH run out.",
+  "quote": "The Calvin cycle does not need light directly, but it stops soon after dark because ATP and NADPH run out.",
+  "accepted": true,
+  "ms": 7198,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7198,
+    "in_tokens": 268,
+    "out_tokens": 56,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "How can a hot, dry day slow down photosynthesis?",
+  "verdict": "right",
+  "answer": "On hot, dry days plants close their stomata to save water. Then less CO2 enters the leaf and photosynthesis slows down.",
+  "quote": "On hot, dry days plants close their stomata to save water. Then less CO2 enters the leaf and photosynthesis slows down.",
+  "accepted": true,
+  "ms": 11175,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11175,
+    "in_tokens": 270,
+    "out_tokens": 70,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "What is the difference between where the light reactions and the Calvin cycle happen?",
+  "verdict": "right",
+  "answer": "The light reactions happen in the thylakoid membrane, while the Calvin cycle happens in the stroma.",
+  "quote": "It happens in the chloroplasts of plant cells. The light reactions take place in the thylakoid membrane. The Calvin cycle takes place in the stroma.",
+  "accepted": true,
+  "ms": 9704,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9703,
+    "in_tokens": 273,
+    "out_tokens": 72,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Who discovered photosynthesis?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2215,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2215,
+    "in_tokens": 263,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Photosynthesis",
+  "task": "ask",
+  "question": "Why are some leaves red in autumn?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2329,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2329,
+    "in_tokens": 266,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "When did the Roman Republic begin?",
+  "verdict": "right",
+  "answer": "The Roman Republic began in 509 BC, when the last king, Tarquin the Proud, was driven out.",
+  "quote": "The Roman Republic began in 509 BC, when the last king, Tarquin the Proud, was driven out.",
+  "accepted": true,
+  "ms": 11876,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11876,
+    "in_tokens": 290,
+    "out_tokens": 66,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How long could a dictator serve in a crisis?",
+  "verdict": "right",
+  "answer": "only for six months",
+  "quote": "In a crisis the Senate could name a dictator, but only for six months.",
+  "accepted": true,
+  "ms": 5728,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 5727,
+    "in_tokens": 293,
+    "out_tokens": 37,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Who won the battle of Actium?",
+  "verdict": "right",
+  "answer": "Octavian won the battle of Actium.",
+  "quote": "His heir Octavian defeated Mark Antony at Actium in 31 BC and became the first emperor, Augustus, in 27 BC.",
+  "accepted": true,
+  "ms": 7079,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7079,
+    "in_tokens": 291,
+    "out_tokens": 55,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Why were there two consuls instead of one?",
+  "verdict": "right",
+  "answer": "Each could veto the other, so that no single man could rule like a king.",
+  "quote": "Each could veto the other, so that no single man could rule like a king.",
+  "accepted": true,
+  "ms": 6747,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6747,
+    "in_tokens": 293,
+    "out_tokens": 50,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Why was Caesar murdered?",
+  "verdict": "right",
+  "answer": "Senators feared he would become king.",
+  "quote": "He was named dictator for life and was murdered in 44 BC by senators who feared he would become king.",
+  "accepted": true,
+  "ms": 6501,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6500,
+    "in_tokens": 288,
+    "out_tokens": 47,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How did the plebeians get their own officials?",
+  "verdict": "right",
+  "answer": "After they went on strike in 494 BC, they won their own officials, the tribunes of the plebs, who could block laws.",
+  "quote": "After they went on strike in 494 BC, they won their own officials, the tribunes of the plebs, who could block laws.",
+  "accepted": true,
+  "ms": 10374,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 10374,
+    "in_tokens": 294,
+    "out_tokens": 78,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "How many soldiers crossed the Rubicon?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2116,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2116,
+    "in_tokens": 291,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The Roman Republic",
+  "task": "ask",
+  "question": "Which language did the plebeians speak?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2240,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2240,
+    "in_tokens": 292,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What is a legal maximum price called?",
+  "verdict": "right",
+  "answer": "price ceiling",
+  "quote": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell.",
+  "accepted": true,
+  "ms": 2466,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2466,
+    "in_tokens": 314,
+    "out_tokens": 61,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What does elasticity measure?",
+  "verdict": "wrong",
+  "answer": "Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+  "quote": "Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+  "accepted": true,
+  "ms": 2155,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2154,
+    "in_tokens": 311,
+    "out_tokens": 55,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Give the example of a price floor from the notes.",
+  "verdict": "wrong",
+  "answer": "A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus.",
+  "quote": "A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus.",
+  "accepted": true,
+  "ms": 2672,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2672,
+    "in_tokens": 317,
+    "out_tokens": 65,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Why can rent control cause a shortage?",
+  "verdict": "right",
+  "answer": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell. Rent control is an example.",
+  "quote": "If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell.",
+  "accepted": true,
+  "ms": 15308,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 15308,
+    "in_tokens": 292,
+    "out_tokens": 83,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Why is demand for insulin inelastic but demand for one brand of cola elastic?",
+  "verdict": "right",
+  "answer": "Demand for insulin is inelastic because patients need it at any price, while demand for one brand of cola is elastic because buyers can switch to another brand.",
+  "quote": "Demand for insulin is inelastic, because patients need it at any price. Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+  "accepted": true,
+  "ms": 10126,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 10126,
+    "in_tokens": 300,
+    "out_tokens": 79,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Compare what a price ceiling and a price floor can cause.",
+  "verdict": "right",
+  "answer": "A price ceiling set below the equilibrium price causes a shortage, while a price floor set above the equilibrium price causes a surplus.",
+  "quote": "A price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell. Rent control is an example. A price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus. The minimum wage is an example.",
+  "accepted": true,
+  "ms": 16173,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 16173,
+    "in_tokens": 296,
+    "out_tokens": 112,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "Who wrote The Wealth of Nations?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2124,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2124,
+    "in_tokens": 291,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Supply and demand",
+  "task": "ask",
+  "question": "What is the minimum wage in Germany?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2144,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2144,
+    "in_tokens": 292,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the unit of force?",
+  "verdict": "right",
+  "answer": "newton",
+  "quote": "The unit of force is the newton.",
+  "accepted": true,
+  "ms": 1517,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1517,
+    "in_tokens": 313,
+    "out_tokens": 32,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the first law also called?",
+  "verdict": "right",
+  "answer": "the law of inertia",
+  "quote": "First law: an object stays at rest or keeps moving in a straight line at constant speed unless a net force acts on it. This is also called the law of inertia.",
+  "accepted": true,
+  "ms": 11383,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2139,
+    "in_tokens": 314,
+    "out_tokens": 51,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9244,
+    "in_tokens": 292,
+    "out_tokens": 56,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is mass measured in?",
+  "verdict": "right",
+  "answer": "kilograms",
+  "quote": "Mass is the amount of matter and is measured in kilograms.",
+  "accepted": true,
+  "ms": 1559,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1559,
+    "in_tokens": 312,
+    "out_tokens": 34,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "Why do the two forces of the third law not cancel each other?",
+  "verdict": "right",
+  "answer": "The two forces act on different objects, so they do not cancel each other.",
+  "quote": "The two forces act on different objects, so they do not cancel each other.",
+  "accepted": true,
+  "ms": 6027,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6027,
+    "in_tokens": 298,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "How can a rocket move in empty space?",
+  "verdict": "right",
+  "answer": "A rocket moves because it pushes gas backwards, and the gas pushes the rocket forwards. It does not need air to push against.",
+  "quote": "A rocket moves because it pushes gas backwards, and the gas pushes the rocket forwards. It does not need air to push against.",
+  "accepted": true,
+  "ms": 7905,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7905,
+    "in_tokens": 293,
+    "out_tokens": 68,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "Explain what happens to your mass and your weight on the Moon.",
+  "verdict": "right",
+  "answer": "Your mass stays the same, but your weight is about one sixth.",
+  "quote": "On the Moon your mass stays the same, but your weight is about one sixth.",
+  "accepted": true,
+  "ms": 5752,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 5752,
+    "in_tokens": 297,
+    "out_tokens": 47,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What year did Newton publish his laws?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 1997,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 1997,
+    "in_tokens": 292,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Newton's laws",
+  "task": "ask",
+  "question": "What is the weight of the Moon?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 4443,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2092,
+    "in_tokens": 314,
+    "out_tokens": 51,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2351,
+    "in_tokens": 292,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wann wurde die Bastille gestürmt?",
+  "verdict": "right",
+  "answer": "Am 14. Juli 1789 stürmte eine Menge die Bastille, ein Gefängnis und Symbol der königlichen Macht.",
+  "quote": "Am 14. Juli 1789 stürmte eine Menge die Bastille, ein Gefängnis und Symbol der königlichen Macht.",
+  "accepted": true,
+  "ms": 15813,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 15813,
+    "in_tokens": 341,
+    "out_tokens": 86,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wie viel Prozent der Bevölkerung gehörten zum Dritten Stand?",
+  "verdict": "right",
+  "answer": "Etwa 98 Prozent der Bevölkerung gehörten zum Dritten Stand.",
+  "quote": "Nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.",
+  "accepted": true,
+  "ms": 10022,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 10022,
+    "in_tokens": 348,
+    "out_tokens": 69,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wer führte die Schreckensherrschaft an?",
+  "verdict": "right",
+  "answer": "Robespierre",
+  "quote": "Danach folgte die Schreckensherrschaft unter Robespierre, die mit dessen Hinrichtung im Juli 1794 endete.",
+  "accepted": true,
+  "ms": 8221,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8220,
+    "in_tokens": 344,
+    "out_tokens": 53,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Warum war Frankreich fast bankrott?",
+  "verdict": "right",
+  "answer": "Frankreich war fast bankrott, vor allem durch teure Kriege und den Hof in Versailles.",
+  "quote": "Frankreich war fast bankrott, vor allem durch teure Kriege und den Hof in Versailles.",
+  "accepted": true,
+  "ms": 9188,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9188,
+    "in_tokens": 340,
+    "out_tokens": 60,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Warum hungerten viele Menschen in Paris?",
+  "verdict": "right",
+  "answer": "Nach schlechten Ernten stieg der Brotpreis stark, und viele Menschen in Paris hungerten.",
+  "quote": "Nach schlechten Ernten stieg der Brotpreis stark, und viele Menschen in Paris hungerten.",
+  "accepted": true,
+  "ms": 7949,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7949,
+    "in_tokens": 340,
+    "out_tokens": 60,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Erkläre, warum der Dritte Stand unzufrieden war.",
+  "verdict": "right",
+  "answer": "Nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.",
+  "quote": "Nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.",
+  "accepted": true,
+  "ms": 12541,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 12541,
+    "in_tokens": 348,
+    "out_tokens": 82,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wie viele Gefangene waren in der Bastille?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2081,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2081,
+    "in_tokens": 342,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Die Französische Revolution",
+  "task": "ask",
+  "question": "Wann wurde Napoleon Kaiser?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2103,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2103,
+    "in_tokens": 337,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Which port does HTTPS use?",
+  "verdict": "right",
+  "answer": "HTTPS uses port 443",
+  "quote": "HTTPS uses port 443, plain HTTP uses port 80.",
+  "accepted": true,
+  "ms": 9513,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2269,
+    "in_tokens": 327,
+    "out_tokens": 62,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7243,
+    "in_tokens": 314,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "What does status code 404 mean?",
+  "verdict": "right",
+  "answer": "Status code 404 means not found.",
+  "quote": "A status code answers: 200 means OK, 404 means not found, and 500 means the server had an error.",
+  "accepted": true,
+  "ms": 9640,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2398,
+    "in_tokens": 329,
+    "out_tokens": 62,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7241,
+    "in_tokens": 318,
+    "out_tokens": 58,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "What does a DNS server return?",
+  "verdict": "right",
+  "answer": "The DNS server returns the IP address that belongs to the name.",
+  "quote": "When you type a web address, the browser first asks a DNS server for the IP address that belongs to the name.",
+  "accepted": true,
+  "ms": 7113,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7113,
+    "in_tokens": 315,
+    "out_tokens": 53,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Why is UDP used for video calls?",
+  "verdict": "right",
+  "answer": "UDP does not repeat lost packets. It is faster to start, and it is used for video calls, where a late packet is useless anyway.",
+  "quote": "UDP does not repeat lost packets. It is faster to start, and it is used for video calls, where a late packet is useless anyway.",
+  "accepted": true,
+  "ms": 8666,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8666,
+    "in_tokens": 316,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "How does TCP make sure that data arrives complete?",
+  "verdict": "right",
+  "answer": "TCP numbers the bytes it sends and repeats lost packets, so data arrives complete and in order.",
+  "quote": "TCP numbers the bytes it sends and repeats lost packets, so data arrives complete and in order.",
+  "accepted": true,
+  "ms": 6724,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6724,
+    "in_tokens": 318,
+    "out_tokens": 54,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Why is the second visit to a page faster?",
+  "verdict": "right",
+  "answer": "Images and scripts are often kept in a cache, so the second visit is faster.",
+  "quote": "Images and scripts are often kept in a cache, so the second visit is faster.",
+  "accepted": true,
+  "ms": 6445,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6444,
+    "in_tokens": 318,
+    "out_tokens": 50,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Which port does FTP use?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 4125,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 1635,
+    "in_tokens": 327,
+    "out_tokens": 35,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2490,
+    "in_tokens": 314,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "How a web page loads",
+  "task": "ask",
+  "question": "Who invented the web browser?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2130,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2130,
+    "in_tokens": 314,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ }
+]

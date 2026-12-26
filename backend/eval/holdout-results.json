@@ -1,0 +1,2408 @@
+[
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "What is it called when plants give off water vapour?",
+  "verdict": "right",
+  "answer": "transpiration",
+  "quote": "Plants also give off water vapour through their leaves.",
+  "accepted": false,
+  "ms": 1273,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1272,
+    "in_tokens": 284,
+    "out_tokens": 31,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How much of the water on Earth is salt water?",
+  "verdict": "right",
+  "answer": "About 97 percent of the water on Earth is salt water.",
+  "quote": "About 97 percent of the water on Earth is salt water.",
+  "accepted": true,
+  "ms": 1963,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1963,
+    "in_tokens": 283,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Where is most fresh water?",
+  "verdict": "right",
+  "answer": "glaciers and ice caps",
+  "quote": "Most fresh water is frozen in glaciers and ice caps.",
+  "accepted": true,
+  "ms": 2131,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2131,
+    "in_tokens": 278,
+    "out_tokens": 34,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why do cities have a higher risk of floods?",
+  "verdict": "right",
+  "answer": "Because asphalt keeps rain from seeping in.",
+  "quote": "So there is more runoff and a higher risk of floods.",
+  "accepted": false,
+  "ms": 1560,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1560,
+    "in_tokens": 282,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How do clouds form?",
+  "verdict": "wrong",
+  "answer": "When the droplets become heavy enough, they fall as rain, snow or hail.",
+  "quote": "This is precipitation.",
+  "accepted": false,
+  "ms": 1723,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1723,
+    "in_tokens": 277,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Compare what happens to rain that becomes surface runoff and rain that refills the groundwater.",
+  "verdict": "wrong",
+  "answer": "Surface runoff and groundwater are two different paths for rainwater. Surface runoff is water that flows over the ground, while groundwater is water that seeps into the soil and refills the groundwater.",
+  "quote": "Part of the rain flows over the ground into rivers. This is surface runoff. Another part seeps into the soil and refills the groundwater.",
+  "accepted": true,
+  "ms": 3720,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3720,
+    "in_tokens": 289,
+    "out_tokens": 87,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How deep is the deepest ocean?",
+  "verdict": "wrong",
+  "answer": "The deepest part of the ocean is the Mariana Trench, which is approximately 36,000 feet (10,973 meters) deep.",
+  "quote": "The deepest part of the ocean is the Mariana Trench, which is approximately 36,000 feet (10,973 meters) deep.",
+  "accepted": false,
+  "ms": 2892,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2892,
+    "in_tokens": 279,
+    "out_tokens": 75,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why is the sea salty?",
+  "verdict": "wrong",
+  "answer": "Because most of the water on Earth is salt water.",
+  "quote": "Most fresh water is frozen in glaciers and ice caps.",
+  "accepted": true,
+  "ms": 1823,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1822,
+    "in_tokens": 278,
+    "out_tokens": 42,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "The water cycle",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 21872,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 21872,
+    "in_tokens": 284,
+    "out_tokens": 543,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "In which phase do the chromosomes line up in the middle?",
+  "verdict": "right",
+  "answer": "metaphase",
+  "quote": "In metaphase the chromosomes line up in the middle of the cell.",
+  "accepted": true,
+  "ms": 2241,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2241,
+    "in_tokens": 299,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How many chromosomes does a human sperm cell have?",
+  "verdict": "right",
+  "answer": "23",
+  "quote": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "accepted": false,
+  "ms": 2032,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2032,
+    "in_tokens": 297,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What happens in the S phase?",
+  "verdict": "right",
+  "answer": "Before mitosis, in the S phase, the cell copies its DNA.",
+  "quote": "The body uses it for growth and for repairing tissue.",
+  "accepted": false,
+  "ms": 2759,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2759,
+    "in_tokens": 294,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Why are siblings not identical?",
+  "verdict": "right",
+  "answer": "Because of crossing over in meiosis.",
+  "quote": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "accepted": true,
+  "ms": 2307,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2307,
+    "in_tokens": 293,
+    "out_tokens": 57,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What is the difference between the cells made by mitosis and by meiosis?",
+  "verdict": "right",
+  "answer": "The difference between the cells made by mitosis and by meiosis is that mitosis makes two identical daughter cells, while meiosis makes four cells that are all different, each with half the number of chromosomes.",
+  "quote": "Mitosis makes two identical daughter cells from one cell. The body uses it for growth and for repairing tissue.",
+  "accepted": false,
+  "ms": 3300,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3300,
+    "in_tokens": 303,
+    "out_tokens": 86,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How can a tumour form?",
+  "verdict": "right",
+  "answer": "cells divide without control, a tumour can form.",
+  "quote": "cells divide without control, a tumour can form.",
+  "accepted": true,
+  "ms": 1938,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1938,
+    "in_tokens": 294,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How long does mitosis take?",
+  "verdict": "wrong",
+  "answer": "Mitosis is a process that makes two identical daughter cells from one cell, and it takes about 24 hours to complete.",
+  "quote": "The phases are prophase, metaphase, anaphase and telophase.",
+  "accepted": false,
+  "ms": 2342,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2342,
+    "in_tokens": 294,
+    "out_tokens": 59,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Who discovered crossing over?",
+  "verdict": "wrong",
+  "answer": "Gregor Johann Mendel",
+  "quote": "The phases are prophase, metaphase, anaphase and telophase.",
+  "accepted": false,
+  "ms": 2225,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2224,
+    "in_tokens": 292,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Cell division",
+  "task": "cards",
+  "verdict": "none",
+  "accepted": false,
+  "cards_wanted": 4,
+  "ms": 52617,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "only 0 of 4 cards passed: a card does not have three different wrong answers",
+    "latency_ms": 52617,
+    "in_tokens": 299,
+    "out_tokens": 1152,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wann trat das Grundgesetz in Kraft?",
+  "verdict": "right",
+  "answer": "1949",
+  "quote": "Es trat am 23. Mai 1949 in Kraft.",
+  "accepted": true,
+  "ms": 3969,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3968,
+    "in_tokens": 342,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wo sitzt das Bundesverfassungsgericht?",
+  "verdict": "right",
+  "answer": "Karlsruhe",
+  "quote": "Das Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.",
+  "accepted": true,
+  "ms": 3695,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3695,
+    "in_tokens": 344,
+    "out_tokens": 55,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer wählt den Bundeskanzler?",
+  "verdict": "right",
+  "answer": "Der Bundestag wählt den Bundeskanzler oder die Bundeskanzlerin.",
+  "quote": "Der Bundestag wird in der Regel alle vier Jahre gewählt.",
+  "accepted": false,
+  "ms": 3535,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3535,
+    "in_tokens": 341,
+    "out_tokens": 54,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Warum gibt es die Gewaltenteilung?",
+  "verdict": "wrong",
+  "answer": "Das Grundgesetz ist die Verfassung der Bundesrepublik Deutschland. Es trat am 23. Mai 1949 in Kraft.",
+  "quote": "Es verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "accepted": false,
+  "ms": 4705,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4705,
+    "in_tokens": 343,
+    "out_tokens": 72,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Was ist der Unterschied zwischen Bundestag und Bundesrat?",
+  "verdict": "wrong",
+  "answer": "Der Bundestag und der Bundesrat sind beide legislative Gremien, aber sie haben unterschiedliche Aufgaben und Rechte.",
+  "quote": "Der Bundestag wird in der Regel alle vier Jahre gewählt. Er wählt den Bundeskanzler oder die Bundeskanzlerin und beschließt Gesetze.",
+  "accepted": false,
+  "ms": 5522,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 5522,
+    "in_tokens": 345,
+    "out_tokens": 84,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Erkläre, was die Ewigkeitsklausel bewirkt.",
+  "verdict": "right",
+  "answer": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "quote": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "accepted": true,
+  "ms": 4872,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4871,
+    "in_tokens": 349,
+    "out_tokens": 77,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wie viele Artikel hat das Grundgesetz?",
+  "verdict": "right",
+  "answer": "3",
+  "quote": "Das Grundgesetz ist die Verfassung der Bundesrepublik Deutschland. Es trat am 23. Mai 1949 in Kraft.",
+  "accepted": false,
+  "ms": 4204,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 4204,
+    "in_tokens": 341,
+    "out_tokens": 63,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer ist gerade Bundespräsident?",
+  "verdict": "wrong",
+  "answer": "Bundespräsident",
+  "quote": "Der Bundestag wird in der Regel alle vier Jahre gewählt. Er wählt den Bundeskanzler oder die Bundeskanzlerin und beschließt Gesetze.",
+  "accepted": false,
+  "ms": 3749,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3749,
+    "in_tokens": 340,
+    "out_tokens": 66,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Das Grundgesetz",
+  "task": "cards",
+  "verdict": "none",
+  "accepted": false,
+  "cards_wanted": 4,
+  "ms": 23230,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "only 0 of 4 cards passed: an answer does not match its quote",
+    "latency_ms": 23230,
+    "in_tokens": 344,
+    "out_tokens": 523,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Who tested himself with nonsense syllables?",
+  "verdict": "right",
+  "answer": "Hermann Ebbinghaus",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885.",
+  "accepted": true,
+  "ms": 2794,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2794,
+    "in_tokens": 278,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "When do we forget fastest?",
+  "verdict": "right",
+  "answer": "right after learning",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885.",
+  "accepted": false,
+  "ms": 1563,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1563,
+    "in_tokens": 276,
+    "out_tokens": 36,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "What helps to move new knowledge into long-term memory?",
+  "verdict": "right",
+  "answer": "Sleep helps to move new knowledge into long-term memory.",
+  "quote": "Sleep helps to move new knowledge into long-term memory.",
+  "accepted": true,
+  "ms": 1773,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1773,
+    "in_tokens": 281,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does retrieval practice work better than reading again?",
+  "verdict": "right",
+  "answer": "Because the effort of remembering makes the memory stronger.",
+  "quote": "Retrieval practice means that you try to remember an answer before you look at it. It works better than reading a text again, because the effort of remembering makes the memory stronger.",
+  "accepted": true,
+  "ms": 2815,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2815,
+    "in_tokens": 280,
+    "out_tokens": 64,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "How does the illusion of competence happen?",
+  "verdict": "wrong",
+  "answer": "The illusion of competence happens when students believe they know something, making it easier for them to recall it. This is because the effort of remembering makes the memory stronger.",
+  "quote": "The illusion of competence happens when students believe they know something, making it easier for them to recall it.",
+  "accepted": false,
+  "ms": 3928,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3928,
+    "in_tokens": 278,
+    "out_tokens": 77,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Compare working memory and long-term memory.",
+  "verdict": "right",
+  "answer": "Working memory holds only a few items for some seconds. Long-term memory can store information for years.",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885. His forgetting curve shows that we forget fastest right after learning.",
+  "accepted": false,
+  "ms": 3228,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3227,
+    "in_tokens": 278,
+    "out_tokens": 70,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Which part of the brain stores memories?",
+  "verdict": "wrong",
+  "answer": "long-term memory",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885. His forgetting curve shows that we forget fastest right after learning.",
+  "accepted": false,
+  "ms": 2450,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2450,
+    "in_tokens": 278,
+    "out_tokens": 55,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does coffee help you concentrate?",
+  "verdict": "wrong",
+  "answer": "Coffee helps you concentrate because it increases alertness and energy, which can improve focus and mental clarity.",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885. His forgetting curve shows that we forget fastest right after learning.",
+  "accepted": false,
+  "ms": 2828,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2828,
+    "in_tokens": 277,
+    "out_tokens": 68,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "small",
+  "topic": "Memory and learning",
+  "task": "cards",
+  "verdict": "none",
+  "accepted": false,
+  "cards_wanted": 5,
+  "ms": 30029,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "only 2 of 5 cards passed: a card does not have three different wrong answers",
+    "latency_ms": 30029,
+    "in_tokens": 282,
+    "out_tokens": 694,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "What is it called when plants give off water vapour?",
+  "verdict": "right",
+  "answer": "It is called transpiration.",
+  "quote": "Plants also give off water vapour through their leaves. This is called transpiration.",
+  "accepted": true,
+  "ms": 7347,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7347,
+    "in_tokens": 263,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How much of the water on Earth is salt water?",
+  "verdict": "right",
+  "answer": "About 97 percent of the water on Earth is salt water.",
+  "quote": "About 97 percent of the water on Earth is salt water.",
+  "accepted": true,
+  "ms": 7996,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7996,
+    "in_tokens": 262,
+    "out_tokens": 44,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Where is most fresh water?",
+  "verdict": "right",
+  "answer": "Most fresh water is frozen in glaciers and ice caps.",
+  "quote": "Most fresh water is frozen in glaciers and ice caps.",
+  "accepted": true,
+  "ms": 6568,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6568,
+    "in_tokens": 257,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why do cities have a higher risk of floods?",
+  "verdict": "right",
+  "answer": "In cities, asphalt keeps rain from seeping in. So there is more runoff and a higher risk of floods.",
+  "quote": "In cities, asphalt keeps rain from seeping in. So there is more runoff and a higher risk of floods.",
+  "accepted": true,
+  "ms": 9907,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9904,
+    "in_tokens": 261,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How do clouds form?",
+  "verdict": "right",
+  "answer": "Warm air rises and cools down. The vapour condenses on tiny dust particles and forms clouds.",
+  "quote": "Warm air rises and cools down. The vapour condenses on tiny dust particles and forms clouds.",
+  "accepted": true,
+  "ms": 9748,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9748,
+    "in_tokens": 256,
+    "out_tokens": 58,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Compare what happens to rain that becomes surface runoff and rain that refills the groundwater.",
+  "verdict": "right",
+  "answer": "Rain that becomes surface runoff flows over the ground into rivers, while rain that refills groundwater seeps into the soil.",
+  "quote": "Part of the rain flows over the ground into rivers. This is surface runoff. Another part seeps into the soil and refills the groundwater.",
+  "accepted": true,
+  "ms": 10945,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 10945,
+    "in_tokens": 268,
+    "out_tokens": 69,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How deep is the deepest ocean?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2438,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2438,
+    "in_tokens": 258,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why is the sea salty?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2762,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2762,
+    "in_tokens": 257,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "The water cycle",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 100256,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 100255,
+    "in_tokens": 264,
+    "out_tokens": 669,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "In which phase do the chromosomes line up in the middle?",
+  "verdict": "right",
+  "answer": "In metaphase the chromosomes line up in the middle of the cell.",
+  "quote": "In metaphase the chromosomes line up in the middle of the cell.",
+  "accepted": true,
+  "ms": 8446,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8446,
+    "in_tokens": 279,
+    "out_tokens": 44,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How many chromosomes does a human sperm cell have?",
+  "verdict": "right",
+  "answer": "A human sperm cell has 23 chromosomes.",
+  "quote": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "accepted": false,
+  "ms": 6995,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6995,
+    "in_tokens": 277,
+    "out_tokens": 52,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What happens in the S phase?",
+  "verdict": "right",
+  "answer": "Before mitosis, in the S phase, the cell copies its DNA. Every chromosome then has two sister chromatids.",
+  "quote": "Before mitosis, in the S phase, the cell copies its DNA. Every chromosome then has two sister chromatids.",
+  "accepted": true,
+  "ms": 8922,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8921,
+    "in_tokens": 274,
+    "out_tokens": 64,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Why are siblings not identical?",
+  "verdict": "right",
+  "answer": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "quote": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "accepted": true,
+  "ms": 8912,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8912,
+    "in_tokens": 273,
+    "out_tokens": 68,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What is the difference between the cells made by mitosis and by meiosis?",
+  "verdict": "right",
+  "answer": "Mitosis makes two identical daughter cells, while meiosis makes four different cells with half the number of chromosomes.",
+  "quote": "Mitosis makes two identical daughter cells from one cell. The body uses it for growth and for repairing tissue. Meiosis makes four cells that are all different, each with half the number of chromosomes. In humans these are egg and sperm cells with 23 chromosomes instead of 46.",
+  "accepted": true,
+  "ms": 15799,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 15798,
+    "in_tokens": 283,
+    "out_tokens": 97,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How can a tumour form?",
+  "verdict": "right",
+  "answer": "If cells divide without control, a tumour can form.",
+  "quote": "If cells divide without control, a tumour can form.",
+  "accepted": true,
+  "ms": 6504,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6504,
+    "in_tokens": 274,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How long does mitosis take?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2687,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2687,
+    "in_tokens": 274,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Who discovered crossing over?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 3089,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 3089,
+    "in_tokens": 272,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Cell division",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 3,
+  "ms": 61783,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 61783,
+    "in_tokens": 280,
+    "out_tokens": 411,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wann trat das Grundgesetz in Kraft?",
+  "verdict": "right",
+  "answer": "Es trat am 23. Mai 1949 in Kraft.",
+  "quote": "Es trat am 23. Mai 1949 in Kraft.",
+  "accepted": true,
+  "ms": 11848,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11848,
+    "in_tokens": 325,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wo sitzt das Bundesverfassungsgericht?",
+  "verdict": "right",
+  "answer": "Das Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.",
+  "quote": "Das Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.",
+  "accepted": true,
+  "ms": 10298,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 10298,
+    "in_tokens": 327,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer wählt den Bundeskanzler?",
+  "verdict": "right",
+  "answer": "Der Bundestag wählt den Bundeskanzler oder die Bundeskanzlerin.",
+  "quote": "Der Bundestag wählt den Bundeskanzler oder die Bundeskanzlerin und beschließt Gesetze.",
+  "accepted": false,
+  "ms": 8962,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8962,
+    "in_tokens": 324,
+    "out_tokens": 61,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Warum gibt es die Gewaltenteilung?",
+  "verdict": "right",
+  "answer": "Die Gewaltenteilung bedeutet, dass Gesetzgebung, Regierung und Gerichte getrennt sind, damit niemand zu viel Macht bekommt. Diese Regeln sind auch eine Antwort auf die Schwächen der Weimarer Verfassung.",
+  "quote": "Die Gewaltenteilung bedeutet, dass Gesetzgebung, Regierung und Gerichte getrennt sind, damit niemand zu viel Macht bekommt. Diese Regeln sind auch eine Antwort auf die Schwächen der Weimarer Verfassung.",
+  "accepted": false,
+  "ms": 16660,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 16659,
+    "in_tokens": 326,
+    "out_tokens": 126,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Was ist der Unterschied zwischen Bundestag und Bundesrat?",
+  "verdict": "right",
+  "answer": "Im Bundestag sind die Bürger direkt gewählt und wählen den Bundeskanzler und beschließen Gesetze. Im Bundesrat sind die Regierungen der 16 Länder vertreten.",
+  "quote": "Im Bundesrat sind die Regierungen der 16 Länder vertreten.",
+  "accepted": false,
+  "ms": 11569,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11569,
+    "in_tokens": 328,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Erkläre, was die Ewigkeitsklausel bewirkt.",
+  "verdict": "right",
+  "answer": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "quote": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "accepted": true,
+  "ms": 11653,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11653,
+    "in_tokens": 332,
+    "out_tokens": 72,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wie viele Artikel hat das Grundgesetz?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2667,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2667,
+    "in_tokens": 324,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer ist gerade Bundespräsident?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2750,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2750,
+    "in_tokens": 323,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Das Grundgesetz",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 144356,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 144356,
+    "in_tokens": 328,
+    "out_tokens": 915,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Who tested himself with nonsense syllables?",
+  "verdict": "right",
+  "answer": "Hermann Ebbinghaus",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885.",
+  "accepted": true,
+  "ms": 8336,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8335,
+    "in_tokens": 258,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "When do we forget fastest?",
+  "verdict": "right",
+  "answer": "We forget fastest right after learning.",
+  "quote": "His forgetting curve shows that we forget fastest right after learning.",
+  "accepted": true,
+  "ms": 6102,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6102,
+    "in_tokens": 256,
+    "out_tokens": 35,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "What helps to move new knowledge into long-term memory?",
+  "verdict": "right",
+  "answer": "Sleep helps to move new knowledge into long-term memory.",
+  "quote": "Sleep helps to move new knowledge into long-term memory.",
+  "accepted": true,
+  "ms": 6765,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6763,
+    "in_tokens": 261,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does retrieval practice work better than reading again?",
+  "verdict": "right",
+  "answer": "The effort of remembering makes the memory stronger.",
+  "quote": "Retrieval practice means that you try to remember an answer before you look at it. It works better than reading a text again, because the effort of remembering makes the memory stronger.",
+  "accepted": true,
+  "ms": 9756,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9756,
+    "in_tokens": 260,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "How does the illusion of competence happen?",
+  "verdict": "right",
+  "answer": "Reading a text again feels easy, so students often believe that they know it.",
+  "quote": "Reading a text again feels easy, so students often believe that they know it.",
+  "accepted": true,
+  "ms": 7451,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7451,
+    "in_tokens": 258,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Compare working memory and long-term memory.",
+  "verdict": "right",
+  "answer": "Working memory holds only a few items for some seconds, while long-term memory can store information for years.",
+  "quote": "Working memory holds only a few items for some seconds. Long-term memory can store information for years.",
+  "accepted": true,
+  "ms": 9571,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9571,
+    "in_tokens": 258,
+    "out_tokens": 57,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Which part of the brain stores memories?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2940,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2940,
+    "in_tokens": 258,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does coffee help you concentrate?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2850,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 2850,
+    "in_tokens": 257,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "large",
+  "topic": "Memory and learning",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 5,
+  "cards_passed": 5,
+  "ms": 122317,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 122317,
+    "in_tokens": 263,
+    "out_tokens": 695,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "What is it called when plants give off water vapour?",
+  "verdict": "right",
+  "answer": "It is called transpiration.",
+  "quote": "Plants also give off water vapour through their leaves. This is called transpiration.",
+  "accepted": true,
+  "ms": 8672,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 1572,
+    "in_tokens": 284,
+    "out_tokens": 31,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7099,
+    "in_tokens": 263,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How much of the water on Earth is salt water?",
+  "verdict": "right",
+  "answer": "About 97 percent of the water on Earth is salt water.",
+  "quote": "About 97 percent of the water on Earth is salt water.",
+  "accepted": true,
+  "ms": 2483,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2483,
+    "in_tokens": 283,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Where is most fresh water?",
+  "verdict": "right",
+  "answer": "glaciers and ice caps",
+  "quote": "Most fresh water is frozen in glaciers and ice caps.",
+  "accepted": true,
+  "ms": 1729,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1728,
+    "in_tokens": 278,
+    "out_tokens": 34,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why do cities have a higher risk of floods?",
+  "verdict": "right",
+  "answer": "In cities, asphalt keeps rain from seeping in. So there is more runoff and a higher risk of floods.",
+  "quote": "In cities, asphalt keeps rain from seeping in. So there is more runoff and a higher risk of floods.",
+  "accepted": true,
+  "ms": 11307,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11307,
+    "in_tokens": 261,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How do clouds form?",
+  "verdict": "right",
+  "answer": "Warm air rises and cools down. The vapour condenses on tiny dust particles and forms clouds.",
+  "quote": "Warm air rises and cools down. The vapour condenses on tiny dust particles and forms clouds.",
+  "accepted": true,
+  "ms": 9584,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9584,
+    "in_tokens": 256,
+    "out_tokens": 58,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Compare what happens to rain that becomes surface runoff and rain that refills the groundwater.",
+  "verdict": "right",
+  "answer": "Rain that becomes surface runoff flows over the ground into rivers, while rain that refills groundwater seeps into the soil.",
+  "quote": "Part of the rain flows over the ground into rivers. This is surface runoff. Another part seeps into the soil and refills the groundwater.",
+  "accepted": true,
+  "ms": 11091,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 11091,
+    "in_tokens": 268,
+    "out_tokens": 69,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "How deep is the deepest ocean?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2412,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2412,
+    "in_tokens": 258,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "ask",
+  "question": "Why is the sea salty?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2425,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2425,
+    "in_tokens": 257,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "The water cycle",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 101097,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 101097,
+    "in_tokens": 264,
+    "out_tokens": 664,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "In which phase do the chromosomes line up in the middle?",
+  "verdict": "right",
+  "answer": "metaphase",
+  "quote": "In metaphase the chromosomes line up in the middle of the cell.",
+  "accepted": true,
+  "ms": 2513,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2513,
+    "in_tokens": 299,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How many chromosomes does a human sperm cell have?",
+  "verdict": "none",
+  "accepted": false,
+  "ms": 11478,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2011,
+    "in_tokens": 297,
+    "out_tokens": 48,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 9467,
+    "in_tokens": 277,
+    "out_tokens": 52,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What happens in the S phase?",
+  "verdict": "right",
+  "answer": "Before mitosis, in the S phase, the cell copies its DNA. Every chromosome then has two sister chromatids.",
+  "quote": "Before mitosis, in the S phase, the cell copies its DNA. Every chromosome then has two sister chromatids.",
+  "accepted": true,
+  "ms": 10381,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2038,
+    "in_tokens": 294,
+    "out_tokens": 48,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8343,
+    "in_tokens": 274,
+    "out_tokens": 64,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Why are siblings not identical?",
+  "verdict": "right",
+  "answer": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "quote": "In meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.",
+  "accepted": true,
+  "ms": 8202,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 8202,
+    "in_tokens": 273,
+    "out_tokens": 68,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "What is the difference between the cells made by mitosis and by meiosis?",
+  "verdict": "right",
+  "answer": "Mitosis makes two identical daughter cells, while meiosis makes four different cells with half the number of chromosomes.",
+  "quote": "Mitosis makes two identical daughter cells from one cell. The body uses it for growth and for repairing tissue. Meiosis makes four cells that are all different, each with half the number of chromosomes. In humans these are egg and sperm cells with 23 chromosomes instead of 46.",
+  "accepted": true,
+  "ms": 13273,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 13273,
+    "in_tokens": 283,
+    "out_tokens": 97,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How can a tumour form?",
+  "verdict": "right",
+  "answer": "If cells divide without control, a tumour can form.",
+  "quote": "If cells divide without control, a tumour can form.",
+  "accepted": true,
+  "ms": 6792,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6792,
+    "in_tokens": 274,
+    "out_tokens": 40,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "How long does mitosis take?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 5559,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2560,
+    "in_tokens": 294,
+    "out_tokens": 59,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2999,
+    "in_tokens": 274,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "ask",
+  "question": "Who discovered crossing over?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2598,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2598,
+    "in_tokens": 272,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Cell division",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 108851,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 108851,
+    "in_tokens": 280,
+    "out_tokens": 715,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wann trat das Grundgesetz in Kraft?",
+  "verdict": "right",
+  "answer": "1949",
+  "quote": "Es trat am 23. Mai 1949 in Kraft.",
+  "accepted": true,
+  "ms": 3096,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 3096,
+    "in_tokens": 342,
+    "out_tokens": 41,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wo sitzt das Bundesverfassungsgericht?",
+  "verdict": "right",
+  "answer": "Das Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.",
+  "quote": "Das Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.",
+  "accepted": true,
+  "ms": 14598,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 14598,
+    "in_tokens": 327,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer wählt den Bundeskanzler?",
+  "verdict": "none",
+  "accepted": false,
+  "ms": 12576,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 2599,
+    "in_tokens": 341,
+    "out_tokens": 54,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "the quote is not in the notes",
+    "latency_ms": 9976,
+    "in_tokens": 324,
+    "out_tokens": 61,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Warum gibt es die Gewaltenteilung?",
+  "verdict": "none",
+  "accepted": false,
+  "ms": 22042,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "the quote is not in the notes",
+    "latency_ms": 22042,
+    "in_tokens": 326,
+    "out_tokens": 126,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Was ist der Unterschied zwischen Bundestag und Bundesrat?",
+  "verdict": "none",
+  "accepted": false,
+  "ms": 14165,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 14165,
+    "in_tokens": 328,
+    "out_tokens": 74,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Erkläre, was die Ewigkeitsklausel bewirkt.",
+  "verdict": "right",
+  "answer": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "quote": "Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.",
+  "accepted": true,
+  "ms": 13925,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 13925,
+    "in_tokens": 332,
+    "out_tokens": 72,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wie viele Artikel hat das Grundgesetz?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 7857,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 4530,
+    "in_tokens": 341,
+    "out_tokens": 63,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 3326,
+    "in_tokens": 324,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "ask",
+  "question": "Wer ist gerade Bundespräsident?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 3093,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 3093,
+    "in_tokens": 323,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Das Grundgesetz",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 4,
+  "cards_passed": 4,
+  "ms": 138689,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 138688,
+    "in_tokens": 328,
+    "out_tokens": 885,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Who tested himself with nonsense syllables?",
+  "verdict": "right",
+  "answer": "Hermann Ebbinghaus",
+  "quote": "Hermann Ebbinghaus tested himself with nonsense syllables in 1885.",
+  "accepted": true,
+  "ms": 2660,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 2660,
+    "in_tokens": 278,
+    "out_tokens": 46,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "When do we forget fastest?",
+  "verdict": "right",
+  "answer": "We forget fastest right after learning.",
+  "quote": "His forgetting curve shows that we forget fastest right after learning.",
+  "accepted": true,
+  "ms": 7464,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "rejected",
+    "reason": "the answer does not match its quote",
+    "latency_ms": 1332,
+    "in_tokens": 276,
+    "out_tokens": 36,
+    "cost_usd": 0
+   },
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6131,
+    "in_tokens": 256,
+    "out_tokens": 35,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "What helps to move new knowledge into long-term memory?",
+  "verdict": "right",
+  "answer": "Sleep helps to move new knowledge into long-term memory.",
+  "quote": "Sleep helps to move new knowledge into long-term memory.",
+  "accepted": true,
+  "ms": 1555,
+  "attempts": [
+   {
+    "model": "llama3.2:1b",
+    "tier": 1,
+    "outcome": "ok",
+    "latency_ms": 1555,
+    "in_tokens": 281,
+    "out_tokens": 38,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does retrieval practice work better than reading again?",
+  "verdict": "right",
+  "answer": "The effort of remembering makes the memory stronger.",
+  "quote": "Retrieval practice means that you try to remember an answer before you look at it. It works better than reading a text again, because the effort of remembering makes the memory stronger.",
+  "accepted": true,
+  "ms": 7896,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 7896,
+    "in_tokens": 260,
+    "out_tokens": 62,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "How does the illusion of competence happen?",
+  "verdict": "right",
+  "answer": "Reading a text again feels easy, so students often believe that they know it.",
+  "quote": "Reading a text again feels easy, so students often believe that they know it.",
+  "accepted": true,
+  "ms": 6176,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 6176,
+    "in_tokens": 258,
+    "out_tokens": 48,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Compare working memory and long-term memory.",
+  "verdict": "right",
+  "answer": "Working memory holds only a few items for some seconds, while long-term memory can store information for years.",
+  "quote": "Working memory holds only a few items for some seconds. Long-term memory can store information for years.",
+  "accepted": true,
+  "ms": 9905,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 9905,
+    "in_tokens": 258,
+    "out_tokens": 57,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Which part of the brain stores memories?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2965,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2965,
+    "in_tokens": 258,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "ask",
+  "question": "Why does coffee help you concentrate?",
+  "verdict": "right",
+  "accepted": false,
+  "ms": 2999,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "rejected",
+    "reason": "says the notes do not contain the answer",
+    "latency_ms": 2999,
+    "in_tokens": 257,
+    "out_tokens": 16,
+    "cost_usd": 0
+   }
+  ]
+ },
+ {
+  "policy": "routed",
+  "topic": "Memory and learning",
+  "task": "cards",
+  "verdict": "right",
+  "accepted": false,
+  "cards_wanted": 5,
+  "cards_passed": 4,
+  "ms": 84623,
+  "attempts": [
+   {
+    "model": "qwen3:4b-instruct",
+    "tier": 2,
+    "outcome": "ok",
+    "latency_ms": 84622,
+    "in_tokens": 263,
+    "out_tokens": 540,
+    "cost_usd": 0
+   }
+  ]
+ }
+]
