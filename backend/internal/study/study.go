@@ -7,7 +7,6 @@ import (
 	"errors"
 	"fmt"
 	"regexp"
-	"slices"
 	"strings"
 	"unicode"
 	"unicode/utf8"
@@ -33,42 +32,38 @@ type Answer struct {
 const cardsSystem = `You write flashcards from a student's notes.
 Use only the notes. Write in the language of the notes.
 Each card has:
-- question: one clear question that makes sense without the notes
-- answer: a short answer, at most 12 words, using words from the notes
-- wrong: exactly 3 short answers that are plausible but wrong
-- quote: one sentence copied word for word from the notes that proves the answer`
+- quote: one sentence copied word for word from the notes
+- question: one clear question that this sentence answers and that makes sense without the notes
+- answer: a short answer, at most 12 words, using words from the quote
+- wrong: exactly 3 short answers that are plausible but wrong`
 
 const askSystem = `You answer a student's question using only their notes.
 Write in the language of the question.
-- found: false if the notes do not contain the answer, otherwise true
-- answer: one to three short sentences, empty if not found
-- quote: one sentence copied word for word from the notes that proves the answer, empty if not found
+- quote: one sentence copied word for word from the notes that proves the answer, empty if there is none
+- answer: one to three short sentences, empty if the notes do not contain the answer
+- found: true if the quote answers the question, otherwise false
 Never use knowledge that is not in the notes.`
 
-func object(props map[string]any) map[string]any {
-	required := make([]string, 0, len(props))
-	for name := range props {
-		required = append(required, name)
-	}
-	slices.Sort(required)
+// A model writes the fields in this order. The quote comes first, so that the
+// answer is built on the proof and not the other way round. Go would sort the
+// keys of a map, so the fields are plain JSON.
+var (
+	askShape = shape(`"quote": {"type": "string"}, "answer": {"type": "string"}, "found": {"type": "boolean"}`,
+		"quote", "answer", "found")
+	cardsShape = shape(`"cards": {"type": "array", "items": {"type": "object",
+		"properties": {
+			"quote": {"type": "string"}, "question": {"type": "string"}, "answer": {"type": "string"},
+			"wrong": {"type": "array", "items": {"type": "string"}}},
+		"required": ["quote", "question", "answer", "wrong"], "additionalProperties": false}}`,
+		"cards")
+)
+
+func shape(properties string, required ...string) map[string]any {
 	return map[string]any{
-		"type": "object", "properties": props,
+		"type": "object", "properties": json.RawMessage("{" + properties + "}"),
 		"required": required, "additionalProperties": false,
 	}
 }
-
-var (
-	text     = map[string]any{"type": "string"}
-	askShape = object(map[string]any{
-		"found": map[string]any{"type": "boolean"}, "answer": text, "quote": text,
-	})
-	cardsShape = object(map[string]any{
-		"cards": map[string]any{"type": "array", "items": object(map[string]any{
-			"question": text, "answer": text, "quote": text,
-			"wrong": map[string]any{"type": "array", "items": text},
-		})},
-	})
-)
 
 // CardCount is how many cards to ask for: about one for every 150 characters.
 func CardCount(notes string) int {
@@ -164,6 +159,14 @@ func ParseAnswer(raw, notes, question string) (Answer, error) {
 	case !inNotes(a.Quote, notes):
 		return a, errors.New("the quote is not in the notes")
 	}
+	// What the answer adds to the question has to come from the quote.
+	news := without(a.Answer, question)
+	switch {
+	case news == "":
+		return a, errors.New("the answer only repeats the question")
+	case !supported(news, a.Quote):
+		return a, errors.New("the answer does not match its quote")
+	}
 	for _, n := range number.FindAllString(a.Answer, -1) {
 		if !strings.Contains(notes, n) && !strings.Contains(question, n) {
 			return a, fmt.Errorf("the number %s is not in the notes", n)
@@ -182,9 +185,36 @@ func plain(s string) string {
 	}), " ")
 }
 
+// inNotes also accepts two sentences from different places, because a comparison
+// often needs both. Each of them has to be real.
 func inNotes(quote, notes string) bool {
-	q := plain(quote)
-	return utf8.RuneCountInString(q) >= 10 && strings.Contains(" "+plain(notes)+" ", " "+q+" ")
+	all := " " + plain(notes) + " "
+	if utf8.RuneCountInString(plain(quote)) < 10 {
+		return false
+	}
+	if strings.Contains(all, " "+plain(quote)+" ") {
+		return true
+	}
+	for _, part := range sentenceEnd.Split(quote, -1) {
+		if p := plain(part); p != "" && (utf8.RuneCountInString(p) < 10 || !strings.Contains(all, " "+p+" ")) {
+			return false
+		}
+	}
+	return true
+}
+
+var sentenceEnd = regexp.MustCompile(`[.!?…]+\s+|\n+`)
+
+// without returns the words of answer that are not in the question.
+func without(answer, question string) string {
+	asked := " " + plain(question) + " "
+	var out []string
+	for _, w := range strings.Fields(plain(answer)) {
+		if !strings.Contains(asked, " "+w+" ") {
+			out = append(out, w)
+		}
+	}
+	return strings.Join(out, " ")
 }
 
 // supported asks for at least half of the longer words of the answer to appear

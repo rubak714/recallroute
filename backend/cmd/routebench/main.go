@@ -23,6 +23,7 @@ import (
 type question struct {
 	Q      string   `json:"q"`
 	Expect []string `json:"expect"` // every pattern has to appear in the answer
+	Forbid []string `json:"forbid"` // and none of these
 	Absent bool     `json:"absent"` // the notes do not contain the answer
 }
 
@@ -39,6 +40,8 @@ type result struct {
 	Question string           `json:"question,omitempty"`
 	Verdict  string           `json:"verdict"` // right, wrong or none
 	Answer   string           `json:"answer,omitempty"`
+	Quote    string           `json:"quote,omitempty"`
+	Accepted bool             `json:"accepted"` // passed the checks, or would have
 	Wanted   int              `json:"cards_wanted,omitempty"`
 	Passed   int              `json:"cards_passed,omitempty"`
 	MS       int64            `json:"ms"`
@@ -60,6 +63,11 @@ func judge(q question, a study.Answer) string {
 			return "wrong"
 		}
 	}
+	for _, pattern := range q.Forbid {
+		if regexp.MustCompile("(?i)" + pattern).MatchString(a.Answer) {
+			return "wrong"
+		}
+	}
 	return "right"
 }
 
@@ -75,7 +83,7 @@ func alone(ctx context.Context, m llm.Model, t topic, q question) (study.Answer,
 	return a, attempts
 }
 
-func run(ctx context.Context, policy string, models []llm.Model, topics []topic) []result {
+func run(ctx context.Context, policy, tasks string, models []llm.Model, topics []topic) []result {
 	// One router for the whole policy, so that it learns how fast the models are.
 	r := router.New(models)
 	var out []result
@@ -96,7 +104,12 @@ func run(ctx context.Context, policy string, models []llm.Model, topics []topic)
 			} else {
 				a, attempts = alone(ctx, models[0], t, q)
 			}
-			add(result{Topic: t.Title, Task: "ask", Question: q.Q, Verdict: judge(q, a), Answer: a.Answer, Attempts: attempts}, start)
+			raw, _ := json.Marshal(a)
+			_, problem := study.ParseAnswer(string(raw), t.Notes, q.Q)
+			add(result{Topic: t.Title, Task: "ask", Question: q.Q, Accepted: problem == nil, Verdict: judge(q, a), Answer: a.Answer, Quote: a.Quote, Attempts: attempts}, start)
+		}
+		if !strings.Contains(tasks, "cards") {
+			continue
 		}
 		start := time.Now()
 		cards, receipt, err := study.MakeCards(ctx, r, t.Notes)
@@ -113,6 +126,8 @@ func main() {
 	models := flag.String("models", "models/local.json", "models file with one model for each tier")
 	questions := flag.String("questions", "eval/dev.json", "questions with the expected answers")
 	save := flag.String("save", "eval/dev-results.json", "where every single answer is saved")
+	policies := flag.String("policies", "small,large,routed", "which of the three to run")
+	tasks := flag.String("tasks", "ask,cards", "leave out cards for a quick look")
 	flag.Parse()
 
 	all, err := llm.LoadModels(*models)
@@ -128,8 +143,7 @@ func main() {
 		log.Fatal(err)
 	}
 	tier := func(n int) []llm.Model {
-		i := slices.IndexFunc(all, func(m llm.Model) bool { return m.Tier == n })
-		return all[i : i+1]
+		return slices.DeleteFunc(slices.Clone(all), func(m llm.Model) bool { return m.Tier != n })
 	}
 	ctx := context.Background()
 	var results []result
@@ -137,15 +151,19 @@ func main() {
 		name   string
 		models []llm.Model
 	}{{"small", tier(1)}, {"large", tier(2)}, {"routed", all}} {
+		if !strings.Contains(*policies, p.name) {
+			continue
+		}
 		// The first call loads the model into memory. That is not part of the race.
 		for _, m := range p.models {
 			_, _ = alone(ctx, m, topics[0], topics[0].Questions[0])
 		}
-		results = append(results, run(ctx, p.name, p.models, topics)...)
-	}
-	raw, _ = json.MarshalIndent(results, "", " ")
-	if err := os.WriteFile(*save, append(raw, '\n'), 0o644); err != nil {
-		log.Fatal(err)
+		results = append(results, run(ctx, p.name, *tasks, p.models, topics)...)
+		// Saved after every round, so that an interrupted run is not lost.
+		raw, _ = json.MarshalIndent(results, "", " ")
+		if err := os.WriteFile(*save, append(raw, '\n'), 0o644); err != nil {
+			log.Fatal(err)
+		}
 	}
 	fmt.Println(table(results))
 }
@@ -169,6 +187,9 @@ func table(results []result) string {
 				count[r.Verdict]++
 				ms = append(ms, r.MS)
 			}
+		}
+		if len(ms) == 0 {
+			continue
 		}
 		slices.Sort(ms)
 		at := func(q float64) float64 { return float64(ms[int(q*float64(len(ms)-1))]) / 1000 }

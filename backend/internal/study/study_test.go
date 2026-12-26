@@ -72,9 +72,13 @@ func TestParseAnswer(t *testing.T) {
 	for name, tc := range map[string]struct{ raw, want string }{
 		"good":            {`{"found":true,"answer":"It uses 3 molecules.",` + quote + `}`, ""},
 		"invented number": {`{"found":true,"answer":"It uses 6 molecules.",` + quote + `}`, "number 6"},
-		"invented quote":  {`{"found":true,"answer":"Three.","quote":"The cycle needs three of them."}`, "not in the notes"},
-		"empty answer":    {`{"found":true,"answer":"",` + quote + `}`, "empty"},
-		"cut off":         {`{"found":true,"ans`, "JSON"},
+		"two real sentences from different places": {`{"found":true,"answer":"They produce ATP in the chloroplasts.","quote":"The light reactions take place in the thylakoid membrane and produce ATP and NADPH. Photosynthesis happens in the chloroplasts of plant cells."}`, ""},
+		"one real and one invented sentence":       {`{"found":true,"answer":"One makes ATP.","quote":"Photosynthesis happens in the chloroplasts of plant cells. It also happens in the roots at night."}`, "not in the notes"},
+		"invented quote":                           {`{"found":true,"answer":"Three.","quote":"The cycle needs three of them."}`, "not in the notes"},
+		"knowledge from elsewhere":                 {`{"found":true,"answer":"Marie Curie",` + quote + `}`, "does not match its quote"},
+		"nothing new":                              {`{"found":true,"answer":"How many molecules",` + quote + `}`, "repeats the question"},
+		"empty answer":                             {`{"found":true,"answer":"",` + quote + `}`, "empty"},
+		"cut off":                                  {`{"found":true,"ans`, "JSON"},
 	} {
 		t.Run(name, func(t *testing.T) {
 			_, err := ParseAnswer(tc.raw, notes, "How many molecules?")
@@ -85,5 +89,12 @@ func TestParseAnswer(t *testing.T) {
 	}
 	if _, err := ParseAnswer(`{"found":false,"answer":"","quote":""}`, notes, "?"); !errors.Is(err, ErrNotFound) {
 		t.Fatalf("got %v", err)
+	}
+}
+
+func TestTheProofIsWrittenFirst(t *testing.T) {
+	raw, _ := json.Marshal(AskRequest(notes, "?").Schema)
+	if quote, found := strings.Index(string(raw), `"quote":`), strings.Index(string(raw), `"found":`); quote < 0 || quote > found {
+		t.Fatalf("%s", raw)
 	}
 }

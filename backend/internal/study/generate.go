@@ -15,7 +15,7 @@ type Receipt struct {
 }
 
 func MakeCards(ctx context.Context, r *router.Router, notes string) ([]Card, Receipt, error) {
-	need := CardsNeed(notes)
+	need := CardsNeed()
 	var cards []Card
 	attempts, err := r.Do(ctx, CardsRequest(notes), need.Tier, func(text string) (err error) {
 		cards, err = ParseCards(text, notes)
@@ -27,7 +27,7 @@ func MakeCards(ctx context.Context, r *router.Router, notes string) ([]Card, Rec
 // Ask answers a question. "Not in the notes" is only believed when the last
 // model in line says so, because small models give up too early.
 func Ask(ctx context.Context, r *router.Router, notes, question string) (Answer, Receipt, error) {
-	need := AskNeed(question)
+	need := AskNeed(notes, question)
 	var answer Answer
 	var last error
 	attempts, err := r.Do(ctx, AskRequest(notes, question), need.Tier, func(text string) error {
