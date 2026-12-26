@@ -62,7 +62,7 @@ func (a *API) withUser(h handler) http.HandlerFunc {
 		token, _ := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer ")
 		user, err := a.Store.UserID(r.Context(), token)
 		if errors.Is(err, store.ErrNotFound) {
-			err = problem{http.StatusUnauthorized, "unknown token"}
+			err = problem{http.StatusUnauthorized, "Unknown token."}
 		}
 		var reply any
 		if err == nil {
@@ -89,19 +89,19 @@ func fail(w http.ResponseWriter, r *http.Request, err error) {
 		return
 	case errors.As(err, &p):
 	case errors.Is(err, store.ErrNotFound):
-		p = problem{http.StatusNotFound, "not found"}
+		p = problem{http.StatusNotFound, "Not found."}
 	case errors.Is(err, store.ErrNotDue):
-		p = problem{http.StatusConflict, err.Error()}
+		p = problem{http.StatusConflict, "This card is not due yet."}
 	default:
 		log.Printf("%s %s: %v", r.Method, r.URL.Path, err)
-		p = problem{http.StatusInternalServerError, "something went wrong on the server"}
+		p = problem{http.StatusInternalServerError, "Something went wrong on the server."}
 	}
 	send(w, p.status, map[string]string{"error": p.message})
 }
 
 func read(r *http.Request, into any) error {
 	if err := json.NewDecoder(r.Body).Decode(into); err != nil {
-		return problem{http.StatusBadRequest, "the request is not valid JSON or is too long"}
+		return problem{http.StatusBadRequest, "The request is not valid JSON or is too long."}
 	}
 	return nil
 }
@@ -143,11 +143,11 @@ func (a *API) createNote(_ http.ResponseWriter, r *http.Request, user int64) (an
 	in.Title, in.Body = strings.TrimSpace(in.Title), strings.TrimSpace(in.Body)
 	switch {
 	case in.Title == "" || utf8.RuneCountInString(in.Title) > 120:
-		return nil, problem{http.StatusBadRequest, "the title needs 1 to 120 characters"}
+		return nil, problem{http.StatusBadRequest, "The title needs 1 to 120 characters."}
 	case utf8.RuneCountInString(in.Body) < 80:
-		return nil, problem{http.StatusBadRequest, "the notes need at least 80 characters"}
+		return nil, problem{http.StatusBadRequest, "The notes need at least 80 characters."}
 	case utf8.RuneCountInString(in.Body) > study.MaxNoteChars:
-		return nil, problem{http.StatusBadRequest, "the notes are longer than 8000 characters, please split them"}
+		return nil, problem{http.StatusBadRequest, "The notes are longer than 8000 characters, please split them."}
 	}
 	id, err := a.Store.CreateNote(r.Context(), user, in.Title, in.Body)
 	return map[string]int64{"id": id}, err
@@ -215,7 +215,7 @@ func (a *API) review(_ http.ResponseWriter, r *http.Request, user int64) (any, e
 	}
 	rating, ok := ratings[in.Rating]
 	if !ok {
-		return nil, problem{http.StatusBadRequest, "rating must be again, hard, good or easy"}
+		return nil, problem{http.StatusBadRequest, "Rating must be again, hard, good or easy."}
 	}
 	due, err := a.Store.Review(r.Context(), user, id, rating, a.Now())
 	return map[string]time.Time{"due": due}, err

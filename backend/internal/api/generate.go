@@ -24,7 +24,7 @@ func (a *API) logRoute(ctx context.Context, user int64, task string, route study
 
 func generationError(err error) error {
 	if errors.Is(err, router.ErrNoAnswer) {
-		return problem{http.StatusBadGateway, "no model gave an answer that your notes can prove, please try again"}
+		return problem{http.StatusBadGateway, "No model gave an answer that your notes can prove, please try again."}
 	}
 	return err
 }
@@ -61,7 +61,7 @@ func (a *API) ask(_ http.ResponseWriter, r *http.Request, user int64) (any, erro
 	}
 	in.Question = strings.TrimSpace(in.Question)
 	if n := utf8.RuneCountInString(in.Question); n < 3 || n > 500 {
-		return nil, problem{http.StatusBadRequest, "the question needs 3 to 500 characters"}
+		return nil, problem{http.StatusBadRequest, "The question needs 3 to 500 characters."}
 	}
 	note, err := a.Store.Note(r.Context(), user, id, a.Now())
 	if err != nil {
