@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Photosynthesis",
+    "notes": "Photosynthesis turns light energy into chemical energy. It happens in the chloroplasts of plant cells.\nThe light reactions take place in the thylakoid membrane. Chlorophyll absorbs light, water is split, and oxygen is released as a by-product. The light reactions make ATP and NADPH.\nThe Calvin cycle takes place in the stroma. It uses the ATP and NADPH from the light reactions to turn CO2 into sugar. The enzyme that fixes CO2 is called RuBisCO.\nThe Calvin cycle does not need light directly, but it stops soon after dark because ATP and NADPH run out.\nOn hot, dry days plants close their stomata to save water. Then less CO2 enters the leaf and photosynthesis slows down.",
+    "questions": [
+      {"q": "Where do the light reactions take place?", "expect": ["thylakoid"]},
+      {"q": "Which enzyme fixes CO2?", "expect": ["rubisco"]},
+      {"q": "What gas is released as a by-product?", "expect": ["oxygen"]},
+      {"q": "Why does the Calvin cycle stop soon after dark?", "expect": ["atp", "nadph"]},
+      {"q": "How can a hot, dry day slow down photosynthesis?", "expect": ["stomata", "co2|carbon dioxide"]},
+      {"q": "What is the difference between where the light reactions and the Calvin cycle happen?", "expect": ["thylakoid", "stroma"]},
+      {"q": "Who discovered photosynthesis?", "absent": true},
+      {"q": "Why are some leaves red in autumn?", "absent": true}
+    ]
+  },
+  {
+    "title": "The Roman Republic",
+    "notes": "The Roman Republic began in 509 BC, when the last king, Tarquin the Proud, was driven out.\nTwo consuls were elected every year. Each could veto the other, so that no single man could rule like a king.\nIn a crisis the Senate could name a dictator, but only for six months.\nPlebeians were ordinary citizens. After they went on strike in 494 BC, they won their own officials, the tribunes of the plebs, who could block laws.\nJulius Caesar crossed the Rubicon with his army in 49 BC, which started a civil war. He was named dictator for life and was murdered in 44 BC by senators who feared he would become king.\nHis heir Octavian defeated Mark Antony at Actium in 31 BC and became the first emperor, Augustus, in 27 BC.",
+    "questions": [
+      {"q": "When did the Roman Republic begin?", "expect": ["509"]},
+      {"q": "How long could a dictator serve in a crisis?", "expect": ["six months|6 months"]},
+      {"q": "Who won the battle of Actium?", "expect": ["octavian|augustus"]},
+      {"q": "Why were there two consuls instead of one?", "expect": ["veto|king|single"]},
+      {"q": "Why was Caesar murdered?", "expect": ["king"]},
+      {"q": "How did the plebeians get their own officials?", "expect": ["strike"]},
+      {"q": "How many soldiers crossed the Rubicon?", "absent": true},
+      {"q": "Which language did the plebeians speak?", "absent": true}
+    ]
+  },
+  {
+    "title": "Supply and demand",
+    "notes": "Demand is how much of a good people want to buy at each price. When the price rises, the quantity demanded falls. This is the law of demand.\nSupply is how much producers want to sell at each price. When the price rises, the quantity supplied rises.\nThe equilibrium price is where the quantity supplied equals the quantity demanded.\nA price ceiling is a legal maximum price. If it is set below the equilibrium price, it causes a shortage, because people want to buy more than producers want to sell. Rent control is an example.\nA price floor is a legal minimum price. If it is set above the equilibrium price, it causes a surplus. The minimum wage is an example.\nElasticity measures how strongly demand reacts to price. Demand for insulin is inelastic, because patients need it at any price. Demand for one brand of cola is elastic, because buyers can switch to another brand.",
+    "questions": [
+      {"q": "What is a legal maximum price called?", "expect": ["ceiling"]},
+      {"q": "What does elasticity measure?", "expect": ["demand", "price"]},
+      {"q": "Give the example of a price floor from the notes.", "expect": ["minimum wage"]},
+      {"q": "Why can rent control cause a shortage?", "expect": ["ceiling|below|maximum|buy more|more than"]},
+      {"q": "Why is demand for insulin inelastic but demand for one brand of cola elastic?", "expect": ["need", "switch|another brand"]},
+      {"q": "Compare what a price ceiling and a price floor can cause.", "expect": ["shortage", "surplus"]},
+      {"q": "Who wrote The Wealth of Nations?", "absent": true},
+      {"q": "What is the minimum wage in Germany?", "absent": true}
+    ]
+  },
+  {
+    "title": "Newton's laws",
+    "notes": "First law: an object stays at rest or keeps moving in a straight line at constant speed unless a net force acts on it. This is also called the law of inertia.\nSecond law: net force equals mass times acceleration, F = ma. The unit of force is the newton. The same force gives a heavier object a smaller acceleration.\nThird law: when object A pushes on object B, B pushes back on A with an equal force in the opposite direction. The two forces act on different objects, so they do not cancel each other.\nMass is the amount of matter and is measured in kilograms. Weight is the pull of gravity on that mass and is measured in newtons. On the Moon your mass stays the same, but your weight is about one sixth.\nA rocket moves because it pushes gas backwards, and the gas pushes the rocket forwards. It does not need air to push against.",
+    "questions": [
+      {"q": "What is the unit of force?", "expect": ["newton"]},
+      {"q": "What is the first law also called?", "expect": ["inertia"]},
+      {"q": "What is mass measured in?", "expect": ["kilogram"]},
+      {"q": "Why do the two forces of the third law not cancel each other?", "expect": ["different objects"]},
+      {"q": "How can a rocket move in empty space?", "expect": ["gas"]},
+      {"q": "Explain what happens to your mass and your weight on the Moon.", "expect": ["same|unchanged|does not change", "sixth|1/6"]},
+      {"q": "What year did Newton publish his laws?", "absent": true},
+      {"q": "What is the weight of the Moon?", "absent": true}
+    ]
+  },
+  {
+    "title": "Die Französische Revolution",
+    "notes": "Die Französische Revolution begann 1789. Frankreich war fast bankrott, vor allem durch teure Kriege und den Hof in Versailles.\nDie Gesellschaft war in drei Stände geteilt: den Klerus, den Adel und den Dritten Stand. Nur der Dritte Stand zahlte die meisten Steuern, obwohl er etwa 98 Prozent der Bevölkerung ausmachte.\nNach schlechten Ernten stieg der Brotpreis stark, und viele Menschen in Paris hungerten.\nAm 14. Juli 1789 stürmte eine Menge die Bastille, ein Gefängnis und Symbol der königlichen Macht.\nIm August 1789 beschloss die Nationalversammlung die Erklärung der Menschen- und Bürgerrechte.\nLudwig XVI. wurde im Januar 1793 hingerichtet. Danach folgte die Schreckensherrschaft unter Robespierre, die mit dessen Hinrichtung im Juli 1794 endete.",
+    "questions": [
+      {"q": "Wann wurde die Bastille gestürmt?", "expect": ["14\\. juli|14\\.07|14\\.7"]},
+      {"q": "Wie viel Prozent der Bevölkerung gehörten zum Dritten Stand?", "expect": ["98"]},
+      {"q": "Wer führte die Schreckensherrschaft an?", "expect": ["robespierre"]},
+      {"q": "Warum war Frankreich fast bankrott?", "expect": ["krieg", "versailles|hof"]},
+      {"q": "Warum hungerten viele Menschen in Paris?", "expect": ["ernte|brotpreis"]},
+      {"q": "Erkläre, warum der Dritte Stand unzufrieden war.", "expect": ["steuer"]},
+      {"q": "Wie viele Gefangene waren in der Bastille?", "absent": true},
+      {"q": "Wann wurde Napoleon Kaiser?", "absent": true}
+    ]
+  },
+  {
+    "title": "How a web page loads",
+    "notes": "When you type a web address, the browser first asks a DNS server for the IP address that belongs to the name.\nThen the browser opens a TCP connection to the server with a three-way handshake: SYN, SYN-ACK, ACK. TCP numbers the bytes it sends and repeats lost packets, so data arrives complete and in order.\nUDP does not repeat lost packets. It is faster to start, and it is used for video calls, where a late packet is useless anyway.\nFor HTTPS, a TLS handshake follows. The server shows a certificate, so the browser can check that it talks to the right server, and both agree on a key for encryption. HTTPS uses port 443, plain HTTP uses port 80.\nThe browser then sends an HTTP request. A status code answers: 200 means OK, 404 means not found, and 500 means the server had an error.\nImages and scripts are often kept in a cache, so the second visit is faster.",
+    "questions": [
+      {"q": "Which port does HTTPS use?", "expect": ["443"]},
+      {"q": "What does status code 404 mean?", "expect": ["not found"]},
+      {"q": "What does a DNS server return?", "expect": ["ip"]},
+      {"q": "Why is UDP used for video calls?", "expect": ["late|faster|repeat"]},
+      {"q": "How does TCP make sure that data arrives complete?", "expect": ["number|repeat|retransmi|resend"]},
+      {"q": "Why is the second visit to a page faster?", "expect": ["cache"]},
+      {"q": "Which port does FTP use?", "absent": true},
+      {"q": "Who invented the web browser?", "absent": true}
+    ]
+  }
+]
