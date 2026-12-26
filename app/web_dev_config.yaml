@@ -1,0 +1,5 @@
+# Lets `flutter run -d chrome` reach the Go server on port 8080.
+server:
+  proxy:
+    - target: "http://localhost:8080/"
+      prefix: "/v1/"
