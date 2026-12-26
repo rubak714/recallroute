@@ -1,4 +1,8 @@
-FROM ghcr.io/cirruslabs/flutter:3.50.4 AS web
+FROM debian:12-slim AS web
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl git unzip xz-utils \
+ && git clone --depth 1 --branch 3.50.4 https://github.com/flutter/flutter /flutter
+ENV PATH=/flutter/bin:$PATH
+RUN flutter precache --web
 WORKDIR /app
 COPY app/pubspec.yaml app/pubspec.lock ./
 RUN flutter pub get --enforce-lockfile
