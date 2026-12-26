@@ -1,0 +1,30 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: recallroute
+      POSTGRES_PASSWORD: recallroute   # only reachable from the app container
+      POSTGRES_DB: recallroute
+    volumes: [data:/var/lib/postgresql/data]
+    healthcheck:
+      test: pg_isready -U recallroute
+      interval: 2s
+      retries: 30
+
+  app:
+    build: .
+    ports: ["127.0.0.1:8080:8080"]
+    environment:
+      DATABASE_URL: postgres://recallroute:recallroute@db:5432/recallroute
+      MODELS_FILE: ${MODELS_FILE:-models/demo.json}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      MISTRAL_API_KEY: ${MISTRAL_API_KEY:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      db: {condition: service_healthy}
+
+volumes:
+  data:
