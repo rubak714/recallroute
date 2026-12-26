@@ -45,7 +45,8 @@ type Model struct {
 	TypicalMS     float64 `json:"typical_ms"` // first guess, replaced by measured latency
 	TimeoutS      int     `json:"timeout_s"`
 	// Left out when not set, because the newest hosted models refuse it.
-	Temperature *float64 `json:"temperature"`
+	Temperature     *float64 `json:"temperature"`
+	ReasoningEffort string   `json:"reasoning_effort"`
 
 	Client Provider `json:"-"`
 }
@@ -80,7 +81,7 @@ func LoadModels(path string) ([]Model, error) {
 		case "demo":
 			m.Client = Demo{}
 		case "openai":
-			m.Client = OpenAI{BaseURL: os.ExpandEnv(m.BaseURL), Key: key, Temperature: m.Temperature}
+			m.Client = OpenAI{BaseURL: os.ExpandEnv(m.BaseURL), Key: key, Temperature: m.Temperature, ReasoningEffort: m.ReasoningEffort}
 		case "anthropic":
 			m.Client = NewAnthropic(key, m.BaseURL)
 		default:

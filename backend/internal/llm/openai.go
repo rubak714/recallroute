@@ -12,9 +12,10 @@ import (
 // OpenAI speaks the chat completions format. Ollama, OpenAI, Gemini and
 // Mistral all offer it, so one client covers the four of them.
 type OpenAI struct {
-	BaseURL     string
-	Key         string
-	Temperature *float64
+	BaseURL         string
+	Key             string
+	Temperature     *float64
+	ReasoningEffort string
 }
 
 func (o OpenAI) Complete(ctx context.Context, model string, req Request) (Response, error) {
@@ -33,6 +34,9 @@ func (o OpenAI) Complete(ctx context.Context, model string, req Request) (Respon
 	}
 	if o.Temperature != nil {
 		payload["temperature"] = *o.Temperature
+	}
+	if o.ReasoningEffort != "" {
+		payload["reasoning_effort"] = o.ReasoningEffort
 	}
 	// OpenAI renamed this field. The others still use the old name.
 	if o.BaseURL == "https://api.openai.com/v1" {
