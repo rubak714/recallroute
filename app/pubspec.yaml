@@ -1,0 +1,30 @@
+name: recallroute
+description: "RecallRoute: flashcards and answers that your own notes can prove."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  http: ^1.7.0
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Figtree
+      fonts:
+        - asset: fonts/Figtree.ttf
+    - family: Bricolage Grotesque
+      fonts:
+        - asset: fonts/BricolageGrotesque.ttf
