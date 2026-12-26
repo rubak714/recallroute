@@ -59,7 +59,7 @@ ThemeData buildTheme(Brightness brightness) {
     appBarTheme: AppBarThemeData(
       backgroundColor: scheme.surface,
       scrolledUnderElevation: 0,
-      titleTextStyle: heading(base.textTheme.titleLarge)?.copyWith(color: scheme.onSurface),
+      titleTextStyle: heading(base.textTheme.titleLarge)?.copyWith(fontSize: 22, color: scheme.onSurface),
     ),
     inputDecorationTheme: const InputDecorationThemeData(border: OutlineInputBorder()),
   );
