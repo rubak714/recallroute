@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d"><title id="t">How RecallRoute works</title><desc id="d">The Flutter app sends a request to the Go server. The server guesses how hard it is, routes it to a small or large model, checks the reply against the notes and returns it with its proof. An error moves to the next model, a rejected answer moves one tier up.</desc><defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs><rect x=".5" y=".5" width="1199" height="663" rx="20" fill="#F8FAFC" stroke="#CBD5E1"/><rect x="30" y="30" width="250" height="420" rx="16" fill="#ECFDF5" stroke="#047857" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="155.0" y="60" font-size="16" font-weight="700" fill="#047857" text-anchor="middle">APP</text>
+<text x="155.0" y="80" font-size="13" fill="#475569" text-anchor="middle">Flutter and Riverpod</text>
+<rect x="52" y="104" width="206" height="72" rx="12" fill="#047857"/>
+<text x="155.0" y="137.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">notes</text>
+<text x="155.0" y="158.0" font-size="13" fill="#fff" text-anchor="middle">paste what you study</text>
+<rect x="52" y="192" width="206" height="72" rx="12" fill="#0F766E"/>
+<text x="155.0" y="225.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">cards and quiz</text>
+<text x="155.0" y="246.0" font-size="13" fill="#fff" text-anchor="middle">each with its proof</text>
+<rect x="52" y="280" width="206" height="72" rx="12" fill="#0E7490"/>
+<text x="155.0" y="313.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">questions</text>
+<text x="155.0" y="334.0" font-size="13" fill="#fff" text-anchor="middle">answers with a quote</text>
+<rect x="52" y="368" width="206" height="60" rx="12" fill="#4338CA"/>
+<text x="155.0" y="395.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">routes</text>
+<text x="155.0" y="416.0" font-size="13" fill="#fff" text-anchor="middle">which model did it</text>
+<rect x="360" y="30" width="440" height="420" rx="16" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="580.0" y="60" font-size="16" font-weight="700" fill="#6D28D9" text-anchor="middle">SERVER</text>
+<text x="580.0" y="80" font-size="13" fill="#475569" text-anchor="middle">Go, standard library HTTP</text>
+<rect x="384" y="104" width="392" height="66" rx="12" fill="#6D28D9"/>
+<text x="580.0" y="134.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1  how hard is it?</text>
+<text x="580.0" y="155.0" font-size="13" fill="#fff" text-anchor="middle">a few word rules, no model call</text>
+<rect x="384" y="196" width="392" height="66" rx="12" fill="#7C3AED"/>
+<text x="580.0" y="226.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2  router</text>
+<text x="580.0" y="247.0" font-size="13" fill="#fff" text-anchor="middle">cheapest and fastest model of that tier first</text>
+<rect x="384" y="288" width="392" height="66" rx="12" fill="#BE185D"/>
+<text x="580.0" y="318.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3  check</text>
+<text x="580.0" y="339.0" font-size="13" fill="#fff" text-anchor="middle">is the quote really in the notes? is the number?</text>
+<rect x="384" y="374" width="186" height="58" rx="12" fill="#1D4ED8"/>
+<text x="477.0" y="400.0" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">scheduler</text>
+<text x="477.0" y="421.0" font-size="13" fill="#fff" text-anchor="middle">FSRS, when a card is due</text>
+<rect x="590" y="374" width="186" height="58" rx="12" fill="#1D4ED8"/>
+<text x="683.0" y="400.0" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">PostgreSQL</text>
+<text x="683.0" y="421.0" font-size="13" fill="#fff" text-anchor="middle">notes, cards, every try</text>
+<rect x="880" y="30" width="290" height="420" rx="16" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="1025.0" y="60" font-size="16" font-weight="700" fill="#C2410C" text-anchor="middle">MODELS</text>
+<text x="1025.0" y="80" font-size="13" fill="#475569" text-anchor="middle">local or paid, any mix</text>
+<rect x="904" y="104" width="242" height="72" rx="12" fill="#C2610C"/>
+<text x="1025.0" y="137.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">tier 1, small</text>
+<text x="1025.0" y="158.0" font-size="13" fill="#fff" text-anchor="middle">llama3.2:1b, luna, haiku ...</text>
+<rect x="904" y="280" width="242" height="72" rx="12" fill="#9A3412"/>
+<text x="1025.0" y="313.0" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">tier 2, large</text>
+<text x="1025.0" y="334.0" font-size="13" fill="#fff" text-anchor="middle">qwen3:4b, sonnet, sol ...</text>
+<path d="M280 137H378" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#m)" />
+<text x="328" y="127" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">request</text>
+<path d="M776 222H840V140H898" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#m)" />
+<text x="842" y="130" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">easy</text>
+<path d="M776 236H840V316H898" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#m)" />
+<text x="842" y="335" font-size="13" font-weight="600" fill="#334155" text-anchor="middle">hard</text>
+<path d="M580 170V190" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#m)" />
+<path d="M580 262V282" fill="none" stroke="#334155" stroke-width="2.6" marker-end="url(#m)" />
+<path d="M384 321H286" fill="none" stroke="#047857" stroke-width="2.6" marker-end="url(#m)" />
+<text x="332" y="311" font-size="13" font-weight="600" fill="#047857" text-anchor="middle">passed</text>
+<path d="M1070 176V274" fill="none" stroke="#B45309" stroke-width="2.6" marker-end="url(#m)" />
+<text x="1058" y="222" font-size="13" font-weight="600" fill="#9A3412" text-anchor="end">answer rejected:</text>
+<text x="1058" y="239" font-size="13" font-weight="600" fill="#9A3412" text-anchor="end">one tier up</text>
+<rect x="30" y="474" width="1140" height="170" rx="16" fill="#fff" stroke="#CBD5E1"/>
+<text x="54" y="504" font-size="16" font-weight="700" fill="#14211B">The way of one question</text>
+<path d="M120 556H1060" stroke="#C5CEC9" stroke-width="8" stroke-linecap="round"/>
+<circle cx="120" cy="556" r="17" fill="#fff" stroke="#14211B" stroke-width="6"/><text x="120" y="562" font-size="16" font-weight="700" fill="#14211B" text-anchor="middle"></text>
+<text x="120" y="598" font-size="13" font-weight="700" fill="#14211B" text-anchor="middle">Question</text>
+<text x="120" y="616" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">asks for one fact, so tier 1</text>
+<text x="120" y="633" font-size="13" font-weight="400" fill="#475569" text-anchor="middle"></text>
+<circle cx="433" cy="556" r="17" fill="#fff" stroke="#B3261E" stroke-width="6"/><text x="433" y="562" font-size="16" font-weight="700" fill="#B3261E" text-anchor="middle">✕</text>
+<text x="433" y="598" font-size="13" font-weight="700" fill="#B3261E" text-anchor="middle">model A: error</text>
+<text x="433" y="616" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">timeout. Says nothing about ability,</text>
+<text x="433" y="633" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">so the next model may try</text>
+<circle cx="746" cy="556" r="17" fill="#fff" stroke="#A85100" stroke-width="6"/><text x="746" y="562" font-size="16" font-weight="700" fill="#A85100" text-anchor="middle">−</text>
+<text x="746" y="598" font-size="13" font-weight="700" fill="#A85100" text-anchor="middle">model B: rejected</text>
+<text x="746" y="616" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">quote not in the notes,</text>
+<text x="746" y="633" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">so only a larger one may try</text>
+<circle cx="1060" cy="556" r="17" fill="#fff" stroke="#00754A" stroke-width="6"/><text x="1060" y="562" font-size="16" font-weight="700" fill="#00754A" text-anchor="middle">✓</text>
+<text x="1050" y="598" font-size="13" font-weight="700" fill="#00754A" text-anchor="middle">large model: accepted</text>
+<text x="1050" y="616" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">the notes prove it</text>
+<text x="1060" y="633" font-size="13" font-weight="400" fill="#475569" text-anchor="middle"></text></svg>
