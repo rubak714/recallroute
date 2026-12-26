@@ -1,0 +1,74 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: test
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 2s --health-retries 30
+    env:
+      TEST_DATABASE_URL: postgres://postgres:test@localhost:5432/postgres
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: backend/go.mod
+          cache-dependency-path: backend/go.sum
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test -race ./...
+      - name: Look for known security problems
+        run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
+
+  app:
+    runs-on: ubuntu-latest
+    container: ghcr.io/cirruslabs/flutter:3.50.4
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v5
+      - run: flutter pub get --enforce-lockfile
+      - run: dart format --output none --set-exit-if-changed lib test
+      - run: flutter analyze
+      - run: flutter test
+
+  walk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker compose up -d --build
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - run: npm install && npx playwright install --with-deps chromium
+        working-directory: e2e
+      - run: curl --retry 30 --retry-delay 1 --retry-all-errors -fsS http://127.0.0.1:8080/healthz
+      - run: npm test
+        working-directory: e2e
+      - name: Keep the notes after a restart
+        run: |
+          token=$(curl -fsS -X POST http://127.0.0.1:8080/v1/users | jq -r .token)
+          body=$(printf 'The Rhine flows through Cologne. %.0s' 1 2 3 4)
+          curl -fsS -H "Authorization: Bearer $token" -d "{\"title\":\"Rivers\",\"body\":\"$body\"}" http://127.0.0.1:8080/v1/notes
+          docker compose down && docker compose up -d
+          curl --retry 30 --retry-delay 1 --retry-all-errors -fsS http://127.0.0.1:8080/healthz
+          curl -fsS -H "Authorization: Bearer $token" http://127.0.0.1:8080/v1/notes | grep Rivers
+      - if: failure()
+        run: docker compose logs
+      - if: failure()
+        uses: actions/upload-artifact@v5
+        with: {name: failed-walk, path: e2e/failed.png}
