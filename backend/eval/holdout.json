@@ -1,0 +1,58 @@
+[
+  {
+    "title": "The water cycle",
+    "notes": "The sun heats oceans and lakes, and water evaporates. Plants also give off water vapour through their leaves. This is called transpiration.\nWarm air rises and cools down. The vapour condenses on tiny dust particles and forms clouds.\nWhen the droplets become heavy enough, they fall as rain, snow or hail. This is precipitation.\nPart of the rain flows over the ground into rivers. This is surface runoff. Another part seeps into the soil and refills the groundwater.\nIn cities, asphalt keeps rain from seeping in. So there is more runoff and a higher risk of floods.\nAbout 97 percent of the water on Earth is salt water. Most fresh water is frozen in glaciers and ice caps.",
+    "questions": [
+      {"q": "What is it called when plants give off water vapour?", "expect": ["transpiration"]},
+      {"q": "How much of the water on Earth is salt water?", "expect": ["97"]},
+      {"q": "Where is most fresh water?", "expect": ["glacier|ice"]},
+      {"q": "Why do cities have a higher risk of floods?", "expect": ["asphalt|runoff|seep"]},
+      {"q": "How do clouds form?", "expect": ["condens", "dust|cool|rise"]},
+      {"q": "Compare what happens to rain that becomes surface runoff and rain that refills the groundwater.", "expect": ["river", "soil|seep"]},
+      {"q": "How deep is the deepest ocean?", "absent": true},
+      {"q": "Why is the sea salty?", "absent": true}
+    ]
+  },
+  {
+    "title": "Cell division",
+    "notes": "Mitosis makes two identical daughter cells from one cell. The body uses it for growth and for repairing tissue.\nBefore mitosis, in the S phase, the cell copies its DNA. Every chromosome then has two sister chromatids.\nThe phases are prophase, metaphase, anaphase and telophase. In metaphase the chromosomes line up in the middle of the cell. In anaphase the sister chromatids are pulled apart.\nMeiosis makes four cells that are all different, each with half the number of chromosomes. In humans these are egg and sperm cells with 23 chromosomes instead of 46.\nIn meiosis, matching chromosomes exchange pieces. This is called crossing over, and it is one reason why siblings are not identical.\nIf cells divide without control, a tumour can form.",
+    "questions": [
+      {"q": "In which phase do the chromosomes line up in the middle?", "expect": ["metaphase"]},
+      {"q": "How many chromosomes does a human sperm cell have?", "expect": ["23"]},
+      {"q": "What happens in the S phase?", "expect": ["cop", "dna"]},
+      {"q": "Why are siblings not identical?", "expect": ["crossing over|exchange"]},
+      {"q": "What is the difference between the cells made by mitosis and by meiosis?", "expect": ["two|2|identical", "four|4|half|different"]},
+      {"q": "How can a tumour form?", "expect": ["control"]},
+      {"q": "How long does mitosis take?", "absent": true},
+      {"q": "Who discovered crossing over?", "absent": true}
+    ]
+  },
+  {
+    "title": "Das Grundgesetz",
+    "notes": "Das Grundgesetz ist die Verfassung der Bundesrepublik Deutschland. Es trat am 23. Mai 1949 in Kraft.\nArtikel 1 schützt die Würde des Menschen. Die Ewigkeitsklausel verbietet, die Grundsätze von Artikel 1 und Artikel 20 zu ändern.\nDer Bundestag wird in der Regel alle vier Jahre gewählt. Er wählt den Bundeskanzler oder die Bundeskanzlerin und beschließt Gesetze.\nIm Bundesrat sind die Regierungen der 16 Länder vertreten.\nDas Bundesverfassungsgericht in Karlsruhe prüft, ob Gesetze mit dem Grundgesetz vereinbar sind.\nGewaltenteilung bedeutet, dass Gesetzgebung, Regierung und Gerichte getrennt sind, damit niemand zu viel Macht bekommt. Diese Regeln sind auch eine Antwort auf die Schwächen der Weimarer Verfassung.",
+    "questions": [
+      {"q": "Wann trat das Grundgesetz in Kraft?", "expect": ["1949"]},
+      {"q": "Wo sitzt das Bundesverfassungsgericht?", "expect": ["karlsruhe"]},
+      {"q": "Wer wählt den Bundeskanzler?", "expect": ["bundestag"]},
+      {"q": "Warum gibt es die Gewaltenteilung?", "expect": ["macht"]},
+      {"q": "Was ist der Unterschied zwischen Bundestag und Bundesrat?", "expect": ["gewählt|wahl|wählt|gesetz", "länder"]},
+      {"q": "Erkläre, was die Ewigkeitsklausel bewirkt.", "expect": ["änder|geändert|verbiet", "1"]},
+      {"q": "Wie viele Artikel hat das Grundgesetz?", "absent": true},
+      {"q": "Wer ist gerade Bundespräsident?", "absent": true}
+    ]
+  },
+  {
+    "title": "Memory and learning",
+    "notes": "Working memory holds only a few items for some seconds. Long-term memory can store information for years.\nHermann Ebbinghaus tested himself with nonsense syllables in 1885. His forgetting curve shows that we forget fastest right after learning.\nSpaced repetition means that you review something again shortly before you would forget it. Each successful review makes the next gap longer.\nRetrieval practice means that you try to remember an answer before you look at it. It works better than reading a text again, because the effort of remembering makes the memory stronger.\nReading a text again feels easy, so students often believe that they know it. This is called the illusion of competence.\nSleep helps to move new knowledge into long-term memory.",
+    "questions": [
+      {"q": "Who tested himself with nonsense syllables?", "expect": ["ebbinghaus"]},
+      {"q": "When do we forget fastest?", "expect": ["right after|after learning|immediately"]},
+      {"q": "What helps to move new knowledge into long-term memory?", "expect": ["sleep"]},
+      {"q": "Why does retrieval practice work better than reading again?", "expect": ["effort|stronger"]},
+      {"q": "How does the illusion of competence happen?", "expect": ["easy|again|re-?read"]},
+      {"q": "Compare working memory and long-term memory.", "expect": ["seconds", "years"]},
+      {"q": "Which part of the brain stores memories?", "absent": true},
+      {"q": "Why does coffee help you concentrate?", "absent": true}
+    ]
+  }
+]
