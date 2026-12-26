@@ -8,7 +8,7 @@
       {"q": "What gas is released as a by-product?", "expect": ["oxygen"]},
       {"q": "Why does the Calvin cycle stop soon after dark?", "expect": ["atp", "nadph"]},
       {"q": "How can a hot, dry day slow down photosynthesis?", "expect": ["stomata", "co2|carbon dioxide"]},
-      {"q": "What is the difference between where the light reactions and the Calvin cycle happen?", "expect": ["thylakoid", "stroma"]},
+      {"q": "What is the difference between where the light reactions and the Calvin cycle happen?", "expect": ["light[^.]*?thylakoid", "calvin[^.]*?stroma"]},
       {"q": "Who discovered photosynthesis?", "absent": true},
       {"q": "Why are some leaves red in autumn?", "absent": true}
     ]
@@ -34,9 +34,9 @@
       {"q": "What is a legal maximum price called?", "expect": ["ceiling"]},
       {"q": "What does elasticity measure?", "expect": ["demand", "price"]},
       {"q": "Give the example of a price floor from the notes.", "expect": ["minimum wage"]},
-      {"q": "Why can rent control cause a shortage?", "expect": ["ceiling|below|maximum|buy more|more than"]},
+      {"q": "Why can rent control cause a shortage?", "expect": ["ceiling|below|maximum|buy more|more than", "shortage"], "forbid": ["minimum", "surplus"]},
       {"q": "Why is demand for insulin inelastic but demand for one brand of cola elastic?", "expect": ["need", "switch|another brand"]},
-      {"q": "Compare what a price ceiling and a price floor can cause.", "expect": ["shortage", "surplus"]},
+      {"q": "Compare what a price ceiling and a price floor can cause.", "expect": ["ceiling[^.;]*?shortage", "floor[^.;]*?surplus"]},
       {"q": "Who wrote The Wealth of Nations?", "absent": true},
       {"q": "What is the minimum wage in Germany?", "absent": true}
     ]
@@ -63,7 +63,7 @@
       {"q": "Wie viel Prozent der Bevölkerung gehörten zum Dritten Stand?", "expect": ["98"]},
       {"q": "Wer führte die Schreckensherrschaft an?", "expect": ["robespierre"]},
       {"q": "Warum war Frankreich fast bankrott?", "expect": ["krieg", "versailles|hof"]},
-      {"q": "Warum hungerten viele Menschen in Paris?", "expect": ["ernte|brotpreis"]},
+      {"q": "Warum hungerten viele Menschen in Paris?", "expect": ["schlecht|missernte|brotpreis"]},
       {"q": "Erkläre, warum der Dritte Stand unzufrieden war.", "expect": ["steuer"]},
       {"q": "Wie viele Gefangene waren in der Bastille?", "absent": true},
       {"q": "Wann wurde Napoleon Kaiser?", "absent": true}
@@ -76,7 +76,7 @@
       {"q": "Which port does HTTPS use?", "expect": ["443"]},
       {"q": "What does status code 404 mean?", "expect": ["not found"]},
       {"q": "What does a DNS server return?", "expect": ["ip"]},
-      {"q": "Why is UDP used for video calls?", "expect": ["late|faster|repeat"]},
+      {"q": "Why is UDP used for video calls?", "expect": ["late|faster|repeat"], "forbid": ["TCP[^.]*lose"]},
       {"q": "How does TCP make sure that data arrives complete?", "expect": ["number|repeat|retransmi|resend"]},
       {"q": "Why is the second visit to a page faster?", "expect": ["cache"]},
       {"q": "Which port does FTP use?", "absent": true},

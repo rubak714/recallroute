@@ -21,7 +21,7 @@
       {"q": "How many chromosomes does a human sperm cell have?", "expect": ["23"]},
       {"q": "What happens in the S phase?", "expect": ["cop", "dna"]},
       {"q": "Why are siblings not identical?", "expect": ["crossing over|exchange"]},
-      {"q": "What is the difference between the cells made by mitosis and by meiosis?", "expect": ["two|2|identical", "four|4|half|different"]},
+      {"q": "What is the difference between the cells made by mitosis and by meiosis?", "expect": ["mitosis[^.;]*?(two|2|identical)", "meiosis[^.;]*?(four|4|half|different)"]},
       {"q": "How can a tumour form?", "expect": ["control"]},
       {"q": "How long does mitosis take?", "absent": true},
       {"q": "Who discovered crossing over?", "absent": true}
@@ -35,7 +35,7 @@
       {"q": "Wo sitzt das Bundesverfassungsgericht?", "expect": ["karlsruhe"]},
       {"q": "Wer wählt den Bundeskanzler?", "expect": ["bundestag"]},
       {"q": "Warum gibt es die Gewaltenteilung?", "expect": ["macht"]},
-      {"q": "Was ist der Unterschied zwischen Bundestag und Bundesrat?", "expect": ["gewählt|wahl|wählt|gesetz", "länder"]},
+      {"q": "Was ist der Unterschied zwischen Bundestag und Bundesrat?", "expect": ["bundestag[^.;]*?(gewählt|wahl|wählt|gesetz)", "bundesrat[^.;]*?länder"]},
       {"q": "Erkläre, was die Ewigkeitsklausel bewirkt.", "expect": ["änder|geändert|verbiet", "1"]},
       {"q": "Wie viele Artikel hat das Grundgesetz?", "absent": true},
       {"q": "Wer ist gerade Bundespräsident?", "absent": true}
@@ -50,7 +50,7 @@
       {"q": "What helps to move new knowledge into long-term memory?", "expect": ["sleep"]},
       {"q": "Why does retrieval practice work better than reading again?", "expect": ["effort|stronger"]},
       {"q": "How does the illusion of competence happen?", "expect": ["easy|again|re-?read"]},
-      {"q": "Compare working memory and long-term memory.", "expect": ["seconds", "years"]},
+      {"q": "Compare working memory and long-term memory.", "expect": ["working[^.;]*?(few|seconds)", "long-term[^.;]*?years"]},
       {"q": "Which part of the brain stores memories?", "absent": true},
       {"q": "Why does coffee help you concentrate?", "absent": true}
     ]
