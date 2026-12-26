@@ -1,0 +1,6 @@
+{
+  "name": "recallroute-e2e",
+  "private": true,
+  "scripts": {"test": "node walk.js"},
+  "dependencies": {"playwright": "1.63.0"}
+}

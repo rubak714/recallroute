@@ -4,3 +4,5 @@ app/build/
 app/.dart_tool/
 app/.idea/
 *.iml
+failed.png
+node_modules/
