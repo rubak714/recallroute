@@ -175,7 +175,9 @@ class _Waiting extends StatefulWidget {
   State<_Waiting> createState() => _WaitingState();
 }
 
-/// Counts the seconds, because a model on a laptop can need a minute.
+/// Counts the seconds, because a model on a laptop can need a minute. There is no
+/// moving bar on purpose: drawing it took so much processor time that a model on
+/// the same computer became three times slower.
 class _WaitingState extends State<_Waiting> {
   final _start = DateTime.now();
   @override
@@ -184,8 +186,6 @@ class _WaitingState extends State<_Waiting> {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const LinearProgressIndicator(),
-        const SizedBox(height: 8),
         StreamBuilder<int>(
           stream: Stream.periodic(const Duration(seconds: 1), (_) => DateTime.now().difference(_start).inSeconds),
           builder: (_, s) => Text('${widget.message} (${count(s.data ?? 0, 'second')})'),
