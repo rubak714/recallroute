@@ -1,4 +1,4 @@
 [
-  {"name": "llama3.2:1b", "provider": "openai", "base_url": "${OLLAMA_URL}/v1", "tier": 1, "typical_ms": 8000, "timeout_s": 120},
-  {"name": "qwen3:4b-instruct", "provider": "openai", "base_url": "${OLLAMA_URL}/v1", "tier": 2, "typical_ms": 25000, "timeout_s": 240}
+  {"name": "llama3.2:1b", "provider": "openai", "base_url": "${OLLAMA_URL}/v1", "tier": 1, "typical_ms": 8000, "temperature": 0, "timeout_s": 120},
+  {"name": "qwen3:4b-instruct", "provider": "openai", "base_url": "${OLLAMA_URL}/v1", "tier": 2, "typical_ms": 25000, "temperature": 0, "timeout_s": 240}
 ]
