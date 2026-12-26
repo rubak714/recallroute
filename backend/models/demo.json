@@ -1,0 +1,4 @@
+[
+  {"name": "demo-small", "provider": "demo", "tier": 1, "timeout_s": 5},
+  {"name": "demo-large", "provider": "demo", "tier": 2, "timeout_s": 5}
+]
