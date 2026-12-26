@@ -1,0 +1,9 @@
+[
+  {"name": "gpt-6-luna", "provider": "openai", "base_url": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY", "tier": 1, "input_per_mtok": 0.10, "output_per_mtok": 0.50, "typical_ms": 2000, "timeout_s": 30},
+  {"name": "claude-haiku-5-5", "provider": "anthropic", "api_key_env": "ANTHROPIC_API_KEY", "tier": 1, "input_per_mtok": 0.10, "output_per_mtok": 0.50, "typical_ms": 2000, "timeout_s": 30},
+  {"name": "mistral-small-latest", "provider": "openai", "base_url": "https://api.mistral.ai/v1", "api_key_env": "MISTRAL_API_KEY", "tier": 1, "input_per_mtok": 0.15, "output_per_mtok": 0.60, "typical_ms": 2000, "timeout_s": 30},
+  {"name": "gemini-3.5-flash-lite", "provider": "openai", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "api_key_env": "GEMINI_API_KEY", "tier": 1, "input_per_mtok": 0.30, "output_per_mtok": 2.50, "typical_ms": 2000, "timeout_s": 30},
+  {"name": "mistral-large-latest", "provider": "openai", "base_url": "https://api.mistral.ai/v1", "api_key_env": "MISTRAL_API_KEY", "tier": 2, "input_per_mtok": 0.70, "output_per_mtok": 2.10, "typical_ms": 5000, "timeout_s": 60},
+  {"name": "gpt-6.2-sol", "provider": "openai", "base_url": "https://api.openai.com/v1", "api_key_env": "OPENAI_API_KEY", "tier": 2, "input_per_mtok": 2.00, "output_per_mtok": 10.00, "typical_ms": 5000, "timeout_s": 60},
+  {"name": "claude-sonnet-5-6", "provider": "anthropic", "api_key_env": "ANTHROPIC_API_KEY", "tier": 2, "input_per_mtok": 2.00, "output_per_mtok": 10.00, "typical_ms": 5000, "timeout_s": 60}
+]
