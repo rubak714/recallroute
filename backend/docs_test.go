@@ -8,7 +8,7 @@ import (
 	"testing"
 )
 
-var link = regexp.MustCompile(`\]\(([^)\s]+)\)|src="([^"]+)"`)
+var link = regexp.MustCompile(`\]\(([^)\s]+)\)|(?:src|href)="([^"]+)"`)
 
 // Every link in the documents to a file of this repository has to lead somewhere.
 func TestLinksInTheDocuments(t *testing.T) {
