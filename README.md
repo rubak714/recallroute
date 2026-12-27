@@ -31,7 +31,7 @@ A student then learns a mistake for the exam.
 Here is who has this problem, and what the project does about it.
 
 <table>
-<tr><th width="170" align="left">Who</th><th width="300" align="left">The problem</th><th width="300" align="left">What RecallRoute does</th></tr>
+<tr><th width="180" align="left">Who</th><th width="330" align="left">The problem</th><th width="330" align="left">What RecallRoute does</th></tr>
 <tr><td><b>Students</b></td><td>They cannot see which AI answer is wrong.</td><td>It shows the sentence from the notes under every answer. No proof, no answer.</td></tr>
 <tr><td><b>Study app companies</b></td><td>A strong AI model costs more for every question. A weak one makes more mistakes.</td><td>It gives easy work to a small model and hard work to a large one, and writes down how well that went.</td></tr>
 <tr><td><b>Teams with many documents</b></td><td>The same worry: is this answer really in our documents?</td><td>The same check could help there. This is an idea. I have not tested it.</td></tr>
@@ -63,7 +63,7 @@ know that because I counted.
 Three things you can do in the app. The pictures show real answers from two free AI models on a normal computer.
 
 <table>
-<tr><th width="256" align="left">Ask your notes</th><th width="256" align="left">Learn with cards</th><th width="256" align="left">See who did the work</th></tr>
+<tr><th width="280" align="left">Ask your notes</th><th width="280" align="left">Learn with cards</th><th width="280" align="left">See who did the work</th></tr>
 <tr><td><img src="docs/screenshots/answer.png" alt="An answer with the sentence from the notes and the way it took" width="230"></td><td><img src="docs/screenshots/review.png" alt="A flashcard with its proof and four buttons with the next date" width="230"></td><td><img src="docs/screenshots/routes.png" alt="Accepted and rejected replies for each model, and the last requests" width="230"></td></tr>
 <tr><td>The answer comes with its proof.</td><td>You say how well you knew it. The app picks the next day to ask you again.</td><td>Here the small model was turned down once, and the large one took over.</td></tr>
 </table>
@@ -80,7 +80,7 @@ A question goes through three steps: guess how hard it is, pick a model, check t
 This is what happens in each case.
 
 <table>
-<tr><th width="170" align="left">What happens</th><th width="300" align="left">What the app does</th><th width="300" align="left">Why</th></tr>
+<tr><th width="180" align="left">What happens</th><th width="330" align="left">What the app does</th><th width="330" align="left">Why</th></tr>
 <tr><td><b>An easy question</b></td><td>It asks a small model first.</td><td>"Who", "when" and "where" often need only one fact.</td></tr>
 <tr><td><b>A hard question</b></td><td>It asks a large model at once.</td><td>"Why" and "how" need more thinking.</td></tr>
 <tr><td><b>A model is down</b></td><td>It tries the next model.</td><td>The student still has an exam tomorrow.</td></tr>
@@ -100,7 +100,7 @@ fast.
 I counted what a student would have seen for 32 new questions.
 
 <table>
-<tr><th width="170" align="left">Who answers</th><th width="150" align="left">Right</th><th width="150" align="left">Wrong</th><th width="150" align="left">No answer</th><th width="150" align="left">Typical wait</th></tr>
+<tr><th width="180" align="left">Who answers</th><th width="165" align="left">Right</th><th width="165" align="left">Wrong</th><th width="165" align="left">No answer</th><th width="165" align="left">Typical wait</th></tr>
 <tr><td><b>Small model alone</b></td><td>20</td><td>12</td><td>0</td><td>2.8 seconds</td></tr>
 <tr><td><b>Large model alone</b></td><td>32</td><td>0</td><td>0</td><td>8.0 seconds</td></tr>
 <tr><td><b>RecallRoute</b></td><td>28</td><td>0</td><td>4</td><td>7.5 seconds</td></tr>
@@ -118,7 +118,7 @@ is saved, and the [evaluation](docs/05-evaluation.md) explains the rest.
 Every tool has one job.
 
 <table>
-<tr><th width="170" align="left">Tool</th><th width="300" align="left">Its job here</th><th width="300" align="left">Why this one</th></tr>
+<tr><th width="180" align="left">Tool</th><th width="330" align="left">Its job here</th><th width="330" align="left">Why this one</th></tr>
 <tr><td><b><a href="https://docs.flutter.dev">Flutter</a></b></td><td>Draws the app.</td><td>One code for the web and for phones. I tested only the web.</td></tr>
 <tr><td><b><a href="https://riverpod.dev">Riverpod</a></b></td><td>Keeps all screens up to date.</td><td>A screen changes by itself when its data changes.</td></tr>
 <tr><td><b><a href="https://go.dev">Go</a></b></td><td>Runs the server.</td><td>It is quick, and it handles many waiting requests well.</td></tr>
@@ -145,7 +145,7 @@ so you can click through everything. They cannot think.
 For real answers, copy [`.env.example`](.env.example) to `.env`, choose one of these, and start again.
 
 <table>
-<tr><th width="170" align="left">I want</th><th width="300" align="left">What to do</th><th width="300" align="left">Good to know</th></tr>
+<tr><th width="180" align="left">I want</th><th width="330" align="left">What to do</th><th width="330" align="left">Good to know</th></tr>
 <tr><td><b>Free models</b></td><td>Install Ollama, then run <code>ollama pull llama3.2:1b</code> and <code>ollama pull qwen3:4b-instruct</code></td><td>On Linux, start Ollama with <code>OLLAMA_HOST=0.0.0.0</code>, and only in a network you trust.</td></tr>
 <tr><td><b>Paid models</b></td><td>Put a key into <code>.env</code> and set <code>MODELS_FILE=models/hosted.json</code></td><td><b>Never tried with a real key.</b> Tested only against a fake server. Your notes go to that company.</td></tr>
 </table>
@@ -163,7 +163,7 @@ MODELS_FILE=models/local.json go run .
 ```
 
 <table>
-<tr><th width="170" align="left">Setting</th><th width="300" align="left">What it does</th><th width="300" align="left">If you leave it out</th></tr>
+<tr><th width="180" align="left">Setting</th><th width="330" align="left">What it does</th><th width="330" align="left">If you leave it out</th></tr>
 <tr><td><code>DATABASE_URL</code></td><td>Where the database is</td><td>the server does not start</td></tr>
 <tr><td><code>MODELS_FILE</code></td><td>Which models may answer</td><td><code>models/demo.json</code></td></tr>
 <tr><td><code>OLLAMA_URL</code></td><td>Where Ollama runs</td><td>needed only for <code>models/local.json</code></td></tr>
@@ -179,7 +179,7 @@ MODELS_FILE=models/local.json go run .
 GitHub runs the first three on every push. It also checks that the notes are still there after a restart.
 
 <table>
-<tr><th width="170" align="left">Test</th><th width="300" align="left">What it checks</th><th width="300" align="left">Command</th></tr>
+<tr><th width="180" align="left">Test</th><th width="330" align="left">What it checks</th><th width="330" align="left">Command</th></tr>
 <tr><td><b>Server</b></td><td>The checks, the choice of model, and that students cannot see each other's notes</td><td><code>go test ./...</code> in <code>backend</code></td></tr>
 <tr><td><b>App</b></td><td>Screens and words</td><td><code>flutter test</code> in <code>app</code></td></tr>
 <tr><td><b>Whole app</b></td><td>A real browser goes from the first note to the last card</td><td><code>npm test</code> in <code>e2e</code></td></tr>
@@ -195,7 +195,7 @@ The database tests need `TEST_DATABASE_URL`. Without it they are skipped.
 These mistakes taught the most. All eight are in the [debug log](docs/04-debug-log.md).
 
 <table>
-<tr><th width="170" align="left">What went wrong</th><th width="300" align="left">Why</th><th width="300" align="left">What changed</th></tr>
+<tr><th width="180" align="left">What went wrong</th><th width="330" align="left">Why</th><th width="330" align="left">What changed</th></tr>
 <tr><td><b>Right answers were thrown away</b></td><td>The model had to say "I found proof" before it had looked for it.</td><td>Now it writes the proof first.</td></tr>
 <tr><td><b>Then it made things up</b></td><td>A real sentence was enough, even if it did not fit the answer.</td><td>Now the answer must match its sentence.</td></tr>
 <tr><td><b>The app slowed the AI down</b></td><td>A moving progress bar used the same processor as the model.</td><td>Now the app only counts the seconds.</td></tr>
@@ -205,7 +205,7 @@ These mistakes taught the most. All eight are in the [debug log](docs/04-debug-l
 **My proof.** This part is mine, and I have not done it yet. No AI may fill it in.
 
 <table>
-<tr><th width="170" align="left">My step</th><th width="300" align="left">What I will show</th><th width="300" align="left">Done</th></tr>
+<tr><th width="180" align="left">My step</th><th width="330" align="left">What I will show</th><th width="330" align="left">Done</th></tr>
 <tr><td><b>Run it on my computer</b></td><td>a screenshot of my own notes</td><td>open</td></tr>
 <tr><td><b>Ask my own questions</b></td><td>ten questions, and what came out</td><td>open</td></tr>
 <tr><td><b>Write my own function</b></td><td>the study streak with two tests</td><td>open</td></tr>
@@ -218,7 +218,7 @@ The steps are explained on [my page](docs/03-my-contribution.md).
 These are the limits I know about.
 
 <table>
-<tr><th width="170" align="left">Limit</th><th width="300" align="left">What it means</th><th width="300" align="left">What could come next</th></tr>
+<tr><th width="180" align="left">Limit</th><th width="330" align="left">What it means</th><th width="330" align="left">What could come next</th></tr>
 <tr><td><b>A small test</b></td><td>32 questions can be luck.</td><td>New questions that I write about my own notes</td></tr>
 <tr><td><b>Paid models</b></td><td>Nobody knows yet if choosing a model saves money.</td><td>The same test with a real key</td></tr>
 <tr><td><b>No login</b></td><td>Do not put it on the internet. Anyone could use your paid key.</td><td>A login and a limit for each student</td></tr>
@@ -233,7 +233,7 @@ I am Rubaiya, a Master's graduate in IT, based in Germany. **Claude, an AI assis
 and wrote the code, the tests and the first version of all texts.** Thank you, Claude.
 
 <table>
-<tr><th width="170" align="left">Part</th><th width="300" align="left">Who</th><th width="300" align="left">More</th></tr>
+<tr><th width="180" align="left">Part</th><th width="330" align="left">Who</th><th width="330" align="left">More</th></tr>
 <tr><td><b>Direction and rules</b></td><td>Me. I asked for a project that fits an AI startup, and chose the coding rules and the form of these pages.</td><td><a href="CLAUDE.md">CLAUDE.md</a></td></tr>
 <tr><td><b>App, server and tests</b></td><td>Claude</td><td><a href="docs/AI_ASSISTANCE.md">What I have checked so far</a></td></tr>
 <tr><td><b>Test questions and results</b></td><td>Claude wrote the questions and ran the test.</td><td><a href="docs/05-evaluation.md">Evaluation</a></td></tr>
