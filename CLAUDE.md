@@ -73,6 +73,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 - Every query takes the user id. Add a case to `TestStudentsCannotSeeEachOther` for a new route.
 - Never tune on `backend/eval/holdout.json`. It is for the final measurement only.
 - Before you finish: `go vet ./... && go test ./...` in `backend` with `TEST_DATABASE_URL` set, and `flutter analyze && flutter test` in `app`.
+- README tables are HTML, so that all have the same column widths (170, 300, 300). Keep the words simple.
 - `docs/03-my-contribution.md` belongs to Rubaiya. No AI assistant fills it in.
 
 _The sections above "This project" are copied from [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) (MIT)._

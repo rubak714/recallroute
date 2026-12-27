@@ -8,6 +8,7 @@ is mine, what is not, and what I still have to check.
 | Direction: a project for engineering roles at AI startups | chose it | | | yes, own choice |
 | Topic: a study app with a model router | asked for a project that fits such a role | Claude proposed it | | not yet |
 | Coding guidelines in [CLAUDE.md](../CLAUDE.md) | chose them | Claude applied them | | yes, own choice |
+| README in one shared format, with easy words | asked for it | Claude wrote it | links are tested | not yet |
 | Structure of this record | chose it | Claude drafted the pages | links are tested | not yet |
 | Server, app, router and checks | | Claude | automatic tests, a walk in a real browser | not yet |
 | Test questions and expected answers | | Claude wrote them | | not yet |
