@@ -9,7 +9,7 @@
 | Huge requests | 64 kB for a request, 8,000 characters for notes | test |
 | A model hangs | every call has its own time limit | test |
 | Notes that contain instructions for the model | the reply must fit a fixed form, its quote must be in the notes, and it can never start an action | partly by tests |
-| Known problems in the packages | `govulncheck` on every push, Dependabot every month | GitHub |
+| Known problems in the packages | `govulncheck` looks through the Go packages on every push | GitHub |
 
 ## What it does not protect against
 
